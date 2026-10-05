@@ -1,0 +1,672 @@
+﻿id,path,question,a,b,c,d,answer,prediction,raw_output,correct,정답내용,예측내용
+train_0017.jpg,train/train_0017.jpg,2026년 8월 20일 강남고속버스터미널에서 08:00에 출발하는 버스의 목적지는 어디인가요?,서산,청주,전주,당진,d,c,c,False,당진,전주
+train_0025.jpg,train/train_0025.jpg,이 이미지 속 원형 테이블을 둘러싼 의자 개수는 몇 개인가요?,5개,3개,6개,4개,d,d,d,True,4개,4개
+train_0033.jpg,train/train_0033.jpg,이 사진에 보이는 빨간색 문(도리이)에 적힌 글씨는 무엇인가요?,下谷神社,明治神宮,出雲大社,?草寺,a,a,a,True,下谷神社,下谷神社
+train_0040.jpg,train/train_0040.jpg,말풍선 안에 적힌 문장은 무엇인가요?,오늘도 행복한 하루 보내!,별을 잡으면 소원이 이루어진다.,꿈은 꼭 이루어진다!,언니 소원도 모두 이뤄질 거야!,d,d,d,True,언니 소원도 모두 이뤄질 거야!,언니 소원도 모두 이뤄질 거야!
+train_0049.jpg,train/train_0049.jpg,사진 속 전기버스에 적힌 문구는 무엇인가요?,전기버스 타고 깨끗한 서울로,전기버스 타고 편안한 서울로,전기버스 타고 숨 쉬는 서울로,전기버스 타고 빠른 서울로,c,c,c,True,전기버스 타고 숨 쉬는 서울로,전기버스 타고 숨 쉬는 서울로
+train_0057.jpg,train/train_0057.jpg,이 이미지에 적힌 문구 중 할인 혜택에 관한 내용은 무엇인가요?,20% OFF,10% OFF,무료 음료 제공,할인 없음,b,b,b,True,10% OFF,10% OFF
+train_0064.jpg,train/train_0064.jpg,이 안내문에 따르면 입실 시간은 언제인가요?,09:00,08:00,07:00,06:00,d,d,d,True,06:00,06:00
+train_0081.jpg,train/train_0081.jpg,이 건물에서 11층에 위치한 학원의 이름은 무엇인가요?,소잠한의원,Lexis Korea,나주곰탕,노엘성형외과,b,b,b,True,Lexis Korea,Lexis Korea
+train_0091.jpg,train/train_0091.jpg,이 가게의 이름은 무엇인가요?,선물가게,우도에서 왔어요 선물가게,딸콩 모자,우도 딸콩 가게,b,a,a,False,우도에서 왔어요 선물가게,선물가게
+train_0097.jpg,train/train_0097.jpg,"이 이미지 속 노란색 안내문에 따르면, 교통비 환금을 더 알뜰하게 챙기려면 무엇에 K-패스만 추가해야 하나요?",교통카드에 K-패스만 추가,부산도시철도에 K-패스만 추가,동백패스에 K-패스만 추가,부산패스에 K-패스만 추가,c,c,c,True,동백패스에 K-패스만 추가,동백패스에 K-패스만 추가
+train_0099.jpg,train/train_0099.jpg,이 조형물에 적혀 있는 글자는 무엇인가요?,부산광역시 관광 안내,자연과 함께하는 산책로,봉수대 가는 길,경관 조명 설치 구간,c,c,c,True,봉수대 가는 길,봉수대 가는 길
+train_0107.jpg,train/train_0107.jpg,이미지에 보이는 제품 중에서 '100% PURE'라고 적혀 있는 것은 무엇인가요?,HONEY,BLACK BEANS,TOMATO SOUP,WHOLE WHEAT PENNE PASTA,a,a,a,True,HONEY,HONEY
+train_0131.jpg,train/train_0131.jpg,이 문구점에서 사용할 수 있는 쿠폰은 무엇에 해당하나요?,문화상품권,주민등록증,민생회복 소비쿠폰,도서상품권,c,c,c,True,민생회복 소비쿠폰,민생회복 소비쿠폰
+train_0136.jpg,train/train_0136.jpg,"용소폭포 안내판에 따르면, 용이 되지 못한 이무기의 눈물에서 생긴 폭포의 이름은 무엇인가요?",천지폭포,용소폭포,비룡폭포,청룡폭포,b,b,b,True,용소폭포,용소폭포
+train_0144.jpg,train/train_0144.jpg,사진 속 '골목안식당' 간판에 적힌 전화번호는 무엇인가요?,T.999-8888,T.123-4567,T.863-9253,T.868-2412,c,c,c,True,T.863-9253,T.863-9253
+train_0147.jpg,train/train_0147.jpg,이 사진 속 건물에 적힌 간판 중에서 올바른 전화번호는 무엇인가요?,031-123-4567,476-5001,02-345-6789,010-9466-2996,b,b,b,True,476-5001,476-5001
+train_0151.jpg,train/train_0151.jpg,이 사진의 안내판에 적혀 있는 산책로 이름은 무엇인가요?,이브이의 비밀산책로,숲속의 작은 길,자연의 비밀 코스,포켓몬의 숲길,a,a,a,True,이브이의 비밀산책로,이브이의 비밀산책로
+train_0157.jpg,train/train_0157.jpg,이 지하철 역 출구 번호는 무엇인가요?,1 출구,4 출구,3 출구,2 출구,a,a,a,True,1 출구,1 출구
+train_0164.jpg,train/train_0164.jpg,왼쪽 문 위에 적혀 있는 간판의 글자는 무엇인가요?,회조여관,서울여관,복덕방,서울복덕방,d,d,d,True,서울복덕방,서울복덕방
+train_0182.jpg,train/train_0182.jpg,화재 발생 시 초기 진압에 사용하는 장비는 무엇인가요?,소화기,소화전,소화장비,소화약제,b,b,b,True,소화전,소화전
+train_0193.jpg,train/train_0193.jpg,8월 4일 화요일 점심 B메뉴로 제공되는 파스타는 무엇인가요?,토마토카레라이스,맛초림탕수육,김가루양념밥,알리오올리오파스타,d,d,d,True,알리오올리오파스타,알리오올리오파스타
+train_0196.jpg,train/train_0196.jpg,이 소파의 이름과 가격은 무엇인가요?,"KIVIK, \180,000","EKTORP, \350,000","GL?STAD, \140,000","MALM, \200,000",c,c,c,True,"GL?STAD, \140,000","GL?STAD, \140,000"
+train_0209.jpg,train/train_0209.jpg,사진 속 선반에 진열된 제품 중 '1+1' 행사 상품은 무엇인가요?,백설 참기름,명품 고추장,백설 사과식초,백설 양조간장,b,d,d,False,명품 고추장,백설 양조간장
+train_0211.jpg,train/train_0211.jpg,"'쓰레기 무단투기 금지' 안내문에 따르면, 무단투기를 적발했을 때 부과되는 과태료는 얼마 이하인가요?",5만원 이하,50만원 이하,100만원 이하,500만원 이하,c,c,c,True,100만원 이하,100만원 이하
+train_0277.jpg,train/train_0277.jpg,이 조각상의 이름은 무엇인가요?,TROLLFJELLEN,TROLLDALEN,TROLLVEGGEN TROLLET,TROLLSKOGEN,c,c,c,True,TROLLVEGGEN TROLLET,TROLLVEGGEN TROLLET
+train_0286.jpg,train/train_0286.jpg,가게 간판에 적힌 초밥 종류에 포함되지 않은 것은 무엇인가요?,사시미,우동,숙성연어,초밥,b,b,b,True,우동,우동
+train_0325.jpg,train/train_0325.jpg,이 생수병에 적혀 있는 브랜드 이름은 무엇인가요?,제주 삼다수,아이시스,삼다수,백산수,d,d,d,True,백산수,백산수
+train_0331.jpg,train/train_0331.jpg,이 가게의 이름은 무엇인가요?,Cafe 모통이,Cafe 모등이,Cafe 모동이,Cafe 모투기,a,c,c,False,Cafe 모통이,Cafe 모동이
+train_0338.jpg,train/train_0338.jpg,이 간판에 적힌 가게 이름은 무엇인가요?,사랑어묵,정다운오뎅,애정오뎅,맛있는오뎅,c,c,c,True,애정오뎅,애정오뎅
+train_0351.jpg,train/train_0351.jpg,이 제품의 가격은 얼마인가요?,"\4,000","\3,500","\3,000","\4,500",b,b,b,True,"\3,500","\3,500"
+train_0355.jpg,train/train_0355.jpg,이 카페의 이름은 무엇인가요?,CAFE COFFEE,CAFE CHOI,CHOI BAKERY,CHOI DESSERT,b,b,b,True,CAFE CHOI,CAFE CHOI
+train_0356.jpg,train/train_0356.jpg,"'사랑 플래그 서는 문장'에 따르면, 어떤 말을 하는 사람이 더 좋아하는 사람인가요?",하여튼 피곤해,하여튼 웃겨,하여튼 희한해,하여튼 이상해,c,b,b,False,하여튼 희한해,하여튼 웃겨
+train_0362.jpg,train/train_0362.jpg,이 사진에 보이는 건물의 이름은 무엇인가요?,광주국제문화센터,서울문화예술회관,부산국제영화관,대전문화예술센터,a,a,a,True,광주국제문화센터,광주국제문화센터
+train_0367.jpg,train/train_0367.jpg,이 음식점의 이름은 무엇인가요?,용호전골,송도낙지,낙곱새,용호낙지,d,d,d,True,용호낙지,용호낙지
+train_0368.jpg,train/train_0368.jpg,이 건물에 위치한 교회의 이름은 무엇인가요?,밴드락,빛이 되는 교회,기독교한국침례회,코인노래연습장,b,b,b,True,빛이 되는 교회,빛이 되는 교회
+train_0385.jpg,train/train_0385.jpg,사진 속 PC방 이름은 무엇인가요?,한마음 세탁,High-end PC Cafe,473-3349,Allben PC,d,d,d,True,Allben PC,Allben PC
+train_0388.jpg,train/train_0388.jpg,이 건물 벽에 붙어 있는 여러 표지판 중에서 금연 구역임을 알리는 표지판에는 어떤 문구가 적혀 있나요?,CCTV 안내문,에스원,금연구역,소방안전관리자 현황표,c,c,c,True,금연구역,금연구역
+train_0412.jpg,train/train_0412.jpg,이 이미지에 보이는 'SWAFFY'라는 단어는 무엇의 약자인가요?,Samsung World Academy For Youth,Samsung WiFi Academy For Youth,Samsung Web Academy For Youth,Samsung Academy For Youth,d,d,d,True,Samsung Academy For Youth,Samsung Academy For Youth
+train_0417.jpg,train/train_0417.jpg,BLUEPOT의 100% 아라비카 핫 아메리카노 가격은 얼마인가요?,"\3,000","\1,800","\2,500","\2,100",d,d,d,True,"\2,100","\2,100"
+train_0420.jpg,train/train_0420.jpg,이 달력에 적혀 있는 연도는 무엇인가요?,2020,2021,2023,2022,d,d,d,True,2022,2022
+train_0428.jpg,train/train_0428.jpg,사진 속 메뉴 번호 27번은 어떤 종류의 빙수인가요?,망고 연인 눈꽃빙수,백두산 딸기 망고 눈꽃빙수,망고 대왕 눈꽃빙수,커피 젤리 눈꽃빙수,b,b,b,True,백두산 딸기 망고 눈꽃빙수,백두산 딸기 망고 눈꽃빙수
+train_0429.jpg,train/train_0429.jpg,이 표지판에서 '올라가는 곳'과 '내려가는 곳'을 각각 어디로 안내하고 있나요?,"올라가는 곳: 2F, 내려가는 곳: 지하주차장","올라가는 곳: 주차장, 내려가는 곳: 1F","올라가는 곳: 지하주차장, 내려가는 곳: 2F","올라가는 곳: 1F, 내려가는 곳: 주차장",d,d,d,True,"올라가는 곳: 1F, 내려가는 곳: 주차장","올라가는 곳: 1F, 내려가는 곳: 주차장"
+train_0463.jpg,train/train_0463.jpg,"'e-편한세상' 건물 안내판에 따르면, 107호는 어느 방향에 있나요?",오른쪽,위쪽,아래쪽,왼쪽,a,a,a,True,오른쪽,오른쪽
+train_0477.jpg,train/train_0477.jpg,이 음식점 간판에 적힌 주된 메뉴는 무엇인가요?,불고기,닭갈비,돼지국밥,한우 곰탕,d,d,d,True,한우 곰탕,한우 곰탕
+train_0478.jpg,train/train_0478.jpg,이 책의 제목은 무엇인가요?,SQL 자격검정 실전문제,데이터베이스 관리,SQL 기초 입문서,프로그래밍 언어 개론,a,a,a,True,SQL 자격검정 실전문제,SQL 자격검정 실전문제
+train_0488.jpg,train/train_0488.jpg,이 건물 벽에 적혀 있는 문구는 무엇인가요?,행복한 입안의 작은 담 백락,행복을 담은 작은 입안 백락,작은 행복을 담은 입안 백락,입안의 작은 행복 행복한 담 백락,d,d,d,True,입안의 작은 행복 행복한 담 백락,입안의 작은 행복 행복한 담 백락
+train_0501.jpg,train/train_0501.jpg,이 벽에 붙어 있는 포스터의 제목은 무엇인가요?,DECEMBER,PLASTICKD RECOMMEND,Remember the Time,Paradise Untold,b,b,b,True,PLASTICKD RECOMMEND,PLASTICKD RECOMMEND
+train_0503.jpg,train/train_0503.jpg,책상 위에 놓인 명패에 적힌 이름은 무엇인가요?,이성일,김철수,박민영,최지은,a,a,a,True,이성일,이성일
+train_0518.jpg,train/train_0518.jpg,가이즈까향나무에 관한 설명으로 맞는 것은 무엇인가요?,"5월에 개화하며, 10월에 결실한다.","6월에 개화하며, 11월에 결실한다.","4월에 개화하며, 9월에 결실한다.","7월에 개화하며, 12월에 결실한다.",c,c,c,True,"4월에 개화하며, 9월에 결실한다.","4월에 개화하며, 9월에 결실한다."
+train_0519.jpg,train/train_0519.jpg,이 가게의 이름은 무엇인가요?,JEAN STORE,UNIQUE STORE,UNIQUE second,UNIQUE JEAN STORE,d,d,d,True,UNIQUE JEAN STORE,UNIQUE JEAN STORE
+train_0531.jpg,train/train_0531.jpg,이 가게의 상호명은 무엇인가요?,오돌뼈 전문점,만나가 닭발,만나가 오돌뼈,교육상담소,c,c,c,True,만나가 오돌뼈,만나가 오돌뼈
+train_0536.jpg,train/train_0536.jpg,"이 도로 표지판에 따르면, 지정차로 위반 시 화물차에 부과되는 벌금은 얼마인가요?",10만원,1만원,3만원,5만원,d,d,d,True,5만원,5만원
+train_0558.jpg,train/train_0558.jpg,이 안내문에 따르면 남자화장실 위치는 어디인가요?,2층 홀 안쪽,3층 홀 안쪽,"2, 3층 계단",1층 입구,c,c,c,True,"2, 3층 계단","2, 3층 계단"
+train_0583.jpg,train/train_0583.jpg,이미지 속 AED 자동 심장 충격기 상자에 적힌 경고 문구는 무엇인가요?,사용 후 반드시 경고음을 꺼주세요.,AED는 전문가만 사용할 수 있습니다.,문을 열면 경고음이 울립니다.,AED 사용 시 주변 사람은 멀리 떨어지세요.,c,c,c,True,문을 열면 경고음이 울립니다.,문을 열면 경고음이 울립니다.
+train_0586.jpg,train/train_0586.jpg,가게 간판에 적힌 상호명은 무엇인가요?,다시다 대흥상회 다시다,장죽 문어구이 식혜 구매,일반 식혜 단호박 식혜,미니멜츠 구슬아이스크림,a,a,a,True,다시다 대흥상회 다시다,다시다 대흥상회 다시다
+train_0593.jpg,train/train_0593.jpg,사진 속 건물 외벽에 붙어 있는 파란색 안내문에 적힌 임대문의 전화번호는 무엇인가요?,02-3456-7890,010-1234-5678,031-9876-5432,010-5358-0747,d,d,d,True,010-5358-0747,010-5358-0747
+train_0622.jpg,train/train_0622.jpg,이미지에 나온 '그루밍 하우스'는 어떤 전문 서비스를 제공하는 곳인가요?,컴퓨터 수리 전문점,반려견 미용 & 파복케어 전문,사진 촬영 전문 스튜디오,한식 국수 전문점,b,b,b,True,반려견 미용 & 파복케어 전문,반려견 미용 & 파복케어 전문
+train_0624.jpg,train/train_0624.jpg,포장지에 적힌 '깨끗한 나라' 휴지 제품의 종류는 무엇인가요?,그린 티 센서티브,순수 무향 프리미엄,내추럴 코튼 클래식,허브가든 아이리스 프리미엄,d,d,d,True,허브가든 아이리스 프리미엄,허브가든 아이리스 프리미엄
+train_0639.jpg,train/train_0639.jpg,사진 속 건물 유리문에 붙어 있는 '임대' 광고에 적힌 연락처 중 하나는 무엇인가요?,010-9876-5432,010-2517-5002,010-1234-5678,010-5555-5555,a,b,b,False,010-9876-5432,010-2517-5002
+train_0644.jpg,train/train_0644.jpg,이 문구는 무엇을 요청하고 있나요?,불을 꺼주세요,문을 닫아주세요,음식을 가져오세요,문을 열어주세요,b,b,b,True,문을 닫아주세요,문을 닫아주세요
+train_0653.jpg,train/train_0653.jpg,위 이미지에 보이는 두 과자 중 '초콜릿이 동째로'라는 문구가 적힌 과자는 무엇인가요?,롯데 칙촉,Market O 브라우니,롯데 초코파이,Market O 초코칩 쿠키,a,a,a,True,롯데 칙촉,롯데 칙촉
+train_0661.jpg,train/train_0661.jpg,이 차량 뒷면에 적힌 문구는 무엇인가요?,서울합기도,최고합기도,대한합기도,제일합기도,d,d,d,True,제일합기도,제일합기도
+train_0663.jpg,train/train_0663.jpg,이 식당 '골뱅이본부'는 어떤 종류의 요리를 전문으로 하나요?,제주도 해산물 전문점,서울식 불고기 전문점,전라도 전통 한식 전문점,동해안 생물 골뱅이요리 전문점,d,d,d,True,동해안 생물 골뱅이요리 전문점,동해안 생물 골뱅이요리 전문점
+train_0685.jpg,train/train_0685.jpg,사진 속 상점 간판 중 'SPECIALTY COFFEE'라는 문구가 적힌 곳은 어디인가요?,%,MAMMOTH COFFEE EXPRESS,Chillax,커피공방,a,a,a,True,%,%
+train_0698.jpg,train/train_0698.jpg,이 사진에 보이는 'shama' 간판 아래에 적혀 있는 문구는 무엇인가요?,serviced apartments,restaurant and bar,fitness center,coffee and bakery,a,a,a,True,serviced apartments,serviced apartments
+train_0713.jpg,train/train_0713.jpg,사진 속 금연거리 안내문에 표시된 금연구역 지정일은 언제인가요?,2020. 1. 1,2019. 8. 1,2021. 5. 3,2018. 7. 15,b,b,b,True,2019. 8. 1,2019. 8. 1
+train_0723.jpg,train/train_0723.jpg,이 사진 속 현수막에 적혀 있는 장소 이름은 무엇인가요?,Chinatown,Golden Gate Bridge,Fisherman's Wharf,Alcatraz Island,c,c,c,True,Fisherman's Wharf,Fisherman's Wharf
+train_0725.jpg,train/train_0725.jpg,사진에 보이는 상자에 적힌 브랜드명이 아닌 것은 무엇인가요?,KOLON MALL,KREAM,FULFILLING,AROMATICA,c,c,c,True,FULFILLING,FULFILLING
+train_0729.jpg,train/train_0729.jpg,3층 11시 30분에 예약된 Room 6의 예약자는 누구인가요?,최재정 님과 손다원 님,김정현 님과 강희진 님,김민수 님과 이경인 님,박건태 님과 배홍인 님,a,a,a,True,최재정 님과 손다원 님,최재정 님과 손다원 님
+train_0757.jpg,train/train_0757.jpg,사진 속 음식점 간판에 적힌 가게 이름은 무엇인가요?,황금 찐빵짬뽕,황금 찐빵짜장,황금 찐빵짜장면집,황금 찐빵짜장면,b,b,b,True,황금 찐빵짜장,황금 찐빵짜장
+train_0758.jpg,train/train_0758.jpg,"학교환경위생 정화구역 안내문에 따르면, 이 지역에서 금지되는 행위가 아닌 것은 무엇인가요?",각종 퇴폐 행위,변태영업,사행성영업,쓰레기 무단투기 행위가 아닌 것,d,d,d,True,쓰레기 무단투기 행위가 아닌 것,쓰레기 무단투기 행위가 아닌 것
+train_0766.jpg,train/train_0766.jpg,사진에 보이는 입구 아치에 적힌 문구는 무엇인가요?,WELCOME TO TAKESHITA,TAKESHITA STREET,HAPPY WINTER,SUMMER FESTIVAL,c,c,c,True,HAPPY WINTER,HAPPY WINTER
+train_0768.jpg,train/train_0768.jpg,사진에 보이는 '신가-으동' 가게에서 판매하는 수제 제품은 무엇인가요?,수제 된장 판매,수제 간장 판매,수제 깐새우장 판매,수제 고추장 판매,c,c,c,True,수제 깐새우장 판매,수제 깐새우장 판매
+train_0772.jpg,train/train_0772.jpg,이 사진 속 역 이름은 무엇인가요?,부산역,광주역,동대구역,서울역,c,c,c,True,동대구역,동대구역
+train_0780.jpg,train/train_0780.jpg,모션데스크 컨트롤스위치의 할인된 가격은 얼마인가요?,"520,000","605,000",14%,"700,000",a,a,a,True,"520,000","520,000"
+train_0784.jpg,train/train_0784.jpg,HOLLYS 커피 매장에서 블랙프라이데이 행사 기간은 언제인가요?,7/24~8/21 매주 금요일,8/1~8/31 매주 토요일,7/1~7/31 매주 목요일,6/1~6/30 매주 수요일,a,a,a,True,7/24~8/21 매주 금요일,7/24~8/21 매주 금요일
+train_0794.jpg,train/train_0794.jpg,이 건물 벽에 적힌 글씨는 무엇인가요?,양원역 매표소,양원역 대합실,양원역 안내소,양원역 화장실,b,c,c,False,양원역 대합실,양원역 안내소
+train_0796.jpg,train/train_0796.jpg,이 음식점 간판에 적힌 상호명은 무엇입니까?,맛있는 순대,천안 순대,먹거리 순대,황우 순대,c,c,c,True,먹거리 순대,먹거리 순대
+train_0798.jpg,train/train_0798.jpg,이 건물 1층에 있는 식당 이름은 무엇인가요?,강남공인 중개사무소,노래방,우리다,소풍 김밥 분식,d,d,d,True,소풍 김밥 분식,소풍 김밥 분식
+train_0803.jpg,train/train_0803.jpg,이 건물 2층에 있는 업종은 무엇인가요?,피면식,커피숍,만화방,서울보석,c,c,c,True,만화방,만화방
+train_0807.jpg,train/train_0807.jpg,이 음료의 1회 제공량 당 열량은 얼마인가요?,79 kcal,190 kcal,4.9 kcal,102 kcal,a,a,a,True,79 kcal,79 kcal
+train_0813.jpg,train/train_0813.jpg,이미지에 보이는 응급환자 발생 시 연락 가능한 전화번호는 무엇인가요?,02-345-6789,1544-1234,119,054-479-5119,d,d,d,True,054-479-5119,054-479-5119
+train_0829.jpg,train/train_0829.jpg,이 사진에 나온 전화번호 중 해동사 전화상담 예약 전화번호는 무엇인가요?,053-719-0460,010-8806-0365,010-1234-5678,053-000-0000,b,b,b,True,010-8806-0365,010-8806-0365
+train_0848.jpg,train/train_0848.jpg,이 사진에 보이는 가게의 주된 판매 품목은 무엇인가요?,닭갈비,떡볶이,장어,대게,d,d,d,True,대게,대게
+train_0861.jpg,train/train_0861.jpg,이 건물 이름은 무엇인가요?,개나리 레인,개나리 레미안,개나무 레미안,개나리 레몬,b,b,b,True,개나리 레미안,개나리 레미안
+train_0864.jpg,train/train_0864.jpg,다음 중 금연구역 표지판에 적힌 내용으로 옳은 것은 무엇인가요?,금연구역 내 흡연자는 15만원의 과태료 부과,금연구역 내 흡연자는 과태료를 부과하지 않음,금연구역 내 흡연자는 5만원의 과태료 부과,금연구역 내 흡연자는 10만원의 과태료 부과,d,d,d,True,금연구역 내 흡연자는 10만원의 과태료 부과,금연구역 내 흡연자는 10만원의 과태료 부과
+train_0865.jpg,train/train_0865.jpg,위 이미지 속 세탁세제 제품 중 '1.2 kg' 용량으로 표시된 제품의 이름은 무엇인가요?,스피드 세탁세제,산소계 표백제,하세탁,버블 완전 트리플 파워,b,b,b,True,산소계 표백제,산소계 표백제
+train_0871.jpg,train/train_0871.jpg,이 노래방 화면에서 예약된 곡 중 'LOVE DIVE'를 부른 가수는 누구인가요?,"티아라, 초신성",루시,IVE(아이브),이브,c,c,c,True,IVE(아이브),IVE(아이브)
+train_0890.jpg,train/train_0890.jpg,이 건물의 이름은 무엇인가요?,부산고속버스터미널,대구종합버스터미널,서울중앙버스터미널,장원종합버스터미널,d,d,d,True,장원종합버스터미널,장원종합버스터미널
+train_0896.jpg,train/train_0896.jpg,이 건물의 3층에 위치한 센터의 이름은 무엇인가요?,better life with sema 과학기술인공제회 IT지원센터,(주)에이전트에이아이랩스,better life with sema 과학기술인공제회 CS센터,세븐일레븐,a,d,d,False,better life with sema 과학기술인공제회 IT지원센터,세븐일레븐
+train_0901.jpg,train/train_0901.jpg,이 가게의 상호명은 무엇인가요?,marie claire store,marie claire shop,marie claire,marie claire bag,c,c,c,True,marie claire,marie claire
+train_0907.jpg,train/train_0907.jpg,이 제품의 향은 무엇인가요?,편백나무 숲 향,자몽 향,장미 향,라벤더 향,a,a,a,True,편백나무 숲 향,편백나무 숲 향
+train_0911.jpg,train/train_0911.jpg,이 마라톤 표지판에 표시된 거리는 얼마인가요?,42km,16km,21km,10km,b,b,b,True,16km,16km
+train_0918.jpg,train/train_0918.jpg,사진 속 안내판에서 '팩 렌즈 특별가' 행사는 어떤 품목과 관련이 있나요?,콘택트 렌즈,안경 렌즈,안경 닦이,안경테,a,a,a,True,콘택트 렌즈,콘택트 렌즈
+train_0923.jpg,train/train_0923.jpg,이 건물 2층에서 운영하는 치과의원 이름은 무엇인가요?,무에타이 영무회관,인동부부치과의원,올 포 유,영무체육관,b,b,b,True,인동부부치과의원,인동부부치과의원
+train_0926.jpg,train/train_0926.jpg,이 사진 속 신호등의 색깔은 무엇인가요?,초록색,파란색,빨간색,노란색,c,c,c,True,빨간색,빨간색
+train_0927.jpg,train/train_0927.jpg,"SSAFY 게시판에 붙어 있는 세 가지 문서 중, 'SSAFY 구성원을 위한 제품 알림장'의 위치는 어디인가요?",오른쪽 하단,오른쪽 상단,왼쪽 상단,왼쪽 하단,b,b,b,True,오른쪽 상단,오른쪽 상단
+train_0929.jpg,train/train_0929.jpg,이 책 시리즈의 제목은 무엇인가요?,기초 한자,한자어,한자어 + 한글,수자를 색 따라 외우기,d,d,d,True,수자를 색 따라 외우기,수자를 색 따라 외우기
+train_0930.jpg,train/train_0930.jpg,이 연구 포스터에서 보호지역에 관한 GBF의 주요 내용에 포함되지 않은 것은 무엇인가요?,기후 변화에 따른 보호지역 관리 방안,GBF의 국내법적 이행 의무,보호지역의 개념 설명,CBD 이행을 위한 국내법적 연혁,a,a,a,True,기후 변화에 따른 보호지역 관리 방안,기후 변화에 따른 보호지역 관리 방안
+train_0931.jpg,train/train_0931.jpg,그림 옆에 적힌 글귀는 무엇인가요?,사람 살라!,사람 살려!,사람 삼려!,사람 살려?,b,b,b,True,사람 살려!,사람 살려!
+train_0939.jpg,train/train_0939.jpg,이 건물의 2층에 위치한 곳의 이름은 무엇인가요?,푸마,열린치과,배스킨라빈스,미즈노,b,b,b,True,열린치과,열린치과
+train_0961.jpg,train/train_0961.jpg,사진 속 식탁 위에 놓인 음식 중 닭고기가 올려진 요리는 무엇인가요?,양념 치킨,닭볶음탕,닭강정,닭튀김,d,d,d,True,닭튀김,닭튀김
+train_0966.jpg,train/train_0966.jpg,'울림한의원'은 언제 개원한다고 적혀 있나요?,7월 개원,9월 개원,8월 개원,10월 개원,c,c,c,True,8월 개원,8월 개원
+train_0976.jpg,train/train_0976.jpg,이 식당의 영업시간은 언제인가요?,"오전 9시 ~ 12시, 오후 1시 ~ 6시","오전 8시 ~ 2시, 오후 3시 ~ 7시","오전 11시 ~ 4시, 오후 6시 ~ 10시","오전 10시 ~ 3시, 오후 5시 ~ 9시",d,d,d,True,"오전 10시 ~ 3시, 오후 5시 ~ 9시","오전 10시 ~ 3시, 오후 5시 ~ 9시"
+train_0984.jpg,train/train_0984.jpg,이 건물의 2층에 있는 한식뷔페의 이름은 무엇인가요?,한식뷔페 밥스타,국요리전문점 초림,한식뷔페 밥나라,국요리전문점 밥스타,a,a,a,True,한식뷔페 밥스타,한식뷔페 밥스타
+train_1001.jpg,train/train_1001.jpg,이 사진 속 상호명은 무엇인가요?,ATOMY,미래 부동산,사진관,YASIN,d,d,d,True,YASIN,YASIN
+train_1006.jpg,train/train_1006.jpg,사진에 보이는 'daiso'는 무엇을 의미하나요?,다이소라는 상호명,제품의 제조 번호,제품 인증 마크,가전제품 모델명,a,a,a,True,다이소라는 상호명,다이소라는 상호명
+train_1032.jpg,train/train_1032.jpg,영수증에 적힌 '春風得意腸'의 가격은 얼마인가요?,$7,$33,$80,$40,b,b,b,True,$33,$33
+train_1033.jpg,train/train_1033.jpg,노트에 적힌 '오늘의 계획' 중 포함되지 않은 항목은 무엇인가요?,데이터 수집 방법 정리,통계 개념 복습,설문지 초안 작성,회의 3시 참석,d,c,c,False,회의 3시 참석,설문지 초안 작성
+train_1034.jpg,train/train_1034.jpg,이 빼빼로 제품 박스에 적혀 있는 칼로리는 얼마인가요?,250 kcal,205 kcal,150 kcal,300 kcal,b,b,b,True,205 kcal,205 kcal
+train_1052.jpg,train/train_1052.jpg,이 소주 병에 적힌 브랜드 이름은 무엇인가요?,깨끗한 밤,순수한 물,좋은 데이,청정 소주,c,c,c,True,좋은 데이,좋은 데이
+train_1073.jpg,train/train_1073.jpg,사진 속 음료 가격표에 따르면 '흑당버블라떼'의 가격은 얼마인가요?,"3,700원","3,500원","4,200원","3,900원",a,a,a,True,"3,700원","3,700원"
+train_1100.jpg,train/train_1100.jpg,이 컵에 적힌 브랜드 이름은 무엇인가요?,LG,STANLEY,SONY,SAMSUNG,b,b,b,True,STANLEY,STANLEY
+train_1105.jpg,train/train_1105.jpg,사진 속 맥주잔에 적혀 있는 문구는 무엇인가요?,내 인생의 행복 역전할맥,내 인생의 승리 역전할맥,내 인생의 역전 역전할맥,내 인생의 역전 역전소맥,c,c,c,True,내 인생의 역전 역전할맥,내 인생의 역전 역전할맥
+train_1110.jpg,train/train_1110.jpg,이 이미지에서 눈에 띄는 붉은색 원 안에 적힌 브랜드 이름은 무엇인가요?,Fanta,CocaCola,Sprite,Pepsi,b,b,b,True,CocaCola,CocaCola
+train_1113.jpg,train/train_1113.jpg,이 도로 표지판에 적힌 도로 이름은 무엇인가요?,강남대로,인동가산로,서초로,마포대로,b,b,b,True,인동가산로,인동가산로
+train_1120.jpg,train/train_1120.jpg,"이 도로 표지판에 '언주로'가 있다고 적혀 있는데, '언주로'까지의 거리는 얼마입니까?",500m,200m,1km,300m,d,d,d,True,300m,300m
+train_1128.jpg,train/train_1128.jpg,이미지 속 큰 기둥에 적힌 문구는 무엇인가요?,대한민국 철도 KTX,대한민국 대표 철도 KTX,한국철도 꿈이 열리는 KTX,한국철도 미래를 여는 KTX,c,c,c,True,한국철도 꿈이 열리는 KTX,한국철도 꿈이 열리는 KTX
+train_1139.jpg,train/train_1139.jpg,사진 속 보습제 제품 중 '바세린'에 적힌 문구는 무엇인가요?,Original PROTECTING JELLY,Moisturizing Cream,자작나무 수분 진크림,SPF 50+ PA+++,a,a,a,True,Original PROTECTING JELLY,Original PROTECTING JELLY
+train_1158.jpg,train/train_1158.jpg,사진에 보이는 민트향 껌의 브랜드명은 무엇인가요?,orbit,eclipse,lotte,xylitol,b,b,b,True,eclipse,eclipse
+train_1159.jpg,train/train_1159.jpg,이미지 속 고기 제품 브랜드 이름은 무엇인가요?,한우 명품관,신선한 고기,최강록의 나야,직영 농장,c,c,c,True,최강록의 나야,최강록의 나야
+train_1161.jpg,train/train_1161.jpg,GOPIZZA에서 고피자 탄산 세트의 가격은 얼마인가요?,"11,400원","12,500원","15,900원","10,000원",a,a,a,True,"11,400원","11,400원"
+train_1164.jpg,train/train_1164.jpg,이 영화 입장권에서 상영 시간은 언제인가요?,18:00 - 20:30,19:15 - 21:50,17:45 - 20:10,20:00 - 22:30,b,b,b,True,19:15 - 21:50,19:15 - 21:50
+train_1167.jpg,train/train_1167.jpg,이미지 속 이클립스 캔디 중에서 청포도향이 첨가된 제품의 색상은 무엇인가요?,노란색,빨간색,파란색,초록색,d,d,d,True,초록색,초록색
+train_1169.jpg,train/train_1169.jpg,이 장소에서 외부인의 출입은 어떻게 되어 있나요?,출입 시 마스크 착용 필수,출입 시 신분증 확인 필요,외부인 출입 금지,외부인 출입 허용,c,c,c,True,외부인 출입 금지,외부인 출입 금지
+train_1184.jpg,train/train_1184.jpg,이 세탁소에서는 세탁부터 건조까지 걸리는 시간이 얼마라고 안내하고 있나요?,2시간 이내,30분 이내,3시간 이내,1시간 이내,d,d,d,True,1시간 이내,1시간 이내
+train_1187.jpg,train/train_1187.jpg,이 계단 벽에 붙어 있는 광고판에 나온 전시회 이름은 무엇인가요?,디지털 아트展,디지몬 어드벤처展,디지털 어드벤처展,디지어드브쳐展,b,b,b,True,디지몬 어드벤처展,디지몬 어드벤처展
+train_1192.jpg,train/train_1192.jpg,이 사진에 보이는 도로명 표지판에 적힌 도로 이름은 무엇인가요?,테헤란로32길,테헤란로33길,테헤란로34길,테헤란로30길,c,c,c,True,테헤란로34길,테헤란로34길
+train_1207.jpg,train/train_1207.jpg,이 시장 입구 간판에 적힌 가게 이름은 무엇인가요?,금강 청과·채소시장,동대문 채소 상회,서울 농산물 시장,한강 과일 마켓,a,a,a,True,금강 청과·채소시장,금강 청과·채소시장
+train_1221.jpg,train/train_1221.jpg,이 사진 속 가게 간판에 적힌 가게 이름은 무엇인가요?,꽃가게,꽃집,꽃밭,꽃자,d,d,d,True,꽃자,꽃자
+train_1228.jpg,train/train_1228.jpg,'인피니티 써클' 작품의 의미로 옳지 않은 것은 무엇인가요?,작품의 앞면에는 도시 속 자연을 담은 힐링공간을 표현한다.,작품은 빛의 속도를 측정하는 과학 실험 장비이다.,작품과 바닥면의 미러링 효과를 통해 원의 무한성을 표현한다.,원의 영원한 순환성을 형상화한 미디어 조각 작품이다.,b,b,b,True,작품은 빛의 속도를 측정하는 과학 실험 장비이다.,작품은 빛의 속도를 측정하는 과학 실험 장비이다.
+train_1236.jpg,train/train_1236.jpg,사진 속 '돌코락스' 변비약 광고에서 강조하는 효과가 아닌 것은 무엇인가요?,9시간 후 배출 가능한 효과,즉각적인 통증 완화,"가스, 복부팽만, 딱딱한 변 완화",밤 사이 부드럽고 편안하게,b,a,a,False,즉각적인 통증 완화,9시간 후 배출 가능한 효과
+train_1239.jpg,train/train_1239.jpg,이 도로 표지판에 따르면 '어정로'는 어느 방향으로 가야 하나요?,좌회전,후진,우회전,직진,d,d,d,True,직진,직진
+train_1244.jpg,train/train_1244.jpg,GS25 아이스크림 초특가 행사에서 9개 구매 시 가격은 얼마인가요?,"9,900원","22,500원","5,000원","11,000원",a,a,a,True,"9,900원","9,900원"
+train_1271.jpg,train/train_1271.jpg,이 사진에 보이는 카페의 이름은 무엇인가요?,EDIYA COFFEE,STARBUCKS,HOLLYS COFFEE,A TWOSOME PLACE,d,d,d,True,A TWOSOME PLACE,A TWOSOME PLACE
+train_1281.jpg,train/train_1281.jpg,이 식당의 이름은 무엇인가요?,한식당 고향,오리한 국별관,오리구이 전문점,맛있는 오리집,b,b,b,True,오리한 국별관,오리한 국별관
+train_1283.jpg,train/train_1283.jpg,'한국이민비자센터'에서 제공하는 서비스는 무엇인가요?,김밥 판매,한의원 진료,이민 비자 업무,치과 치료,c,c,c,True,이민 비자 업무,이민 비자 업무
+train_1285.jpg,train/train_1285.jpg,'지노키오' 제품 중에서 차렵이불+베개커버 2P+패드 세트의 Q 사이즈 가격은 얼마인가요?,"153,000원","187,000원","181,000원","200,000원",c,c,c,True,"181,000원","181,000원"
+train_1292.jpg,train/train_1292.jpg,이 식당 메뉴판에 적힌 음식 이름 중 맞는 것은 무엇인가요?,포카포키,포카포코,포카포무,포카포카,d,a,a,False,포카포카,포카포키
+train_1307.jpg,train/train_1307.jpg,"이 이미지에 적힌 '매표 무인화 안내'에 따르면, 티켓 교환·환불·현장 할인 발권은 어디에서 가능합니까?",매점에서 가능하다,고객센터에서 가능하다,온라인에서 가능하다,티켓판매기에서 가능하다,a,a,a,True,매점에서 가능하다,매점에서 가능하다
+train_1310.jpg,train/train_1310.jpg,사진 속 길레트 프로쉴드 면도날 14개입의 할인 전 가격은 얼마인가요?,"20,000원","49,900원","22,990원","69,900원",b,d,d,False,"49,900원","69,900원"
+train_1325.jpg,train/train_1325.jpg,이 제품의 가격은 얼마인가요?,\15000,\35000,\25000,\45000,c,c,c,True,\25000,\25000
+train_1326.jpg,train/train_1326.jpg,이 가게에서 판매하는 '방탄유리'의 3D 곡면 가격은 얼마인가요?,"13,200원","5,500원","9,000원","5,000원",c,c,c,True,"9,000원","9,000원"
+train_1333.jpg,train/train_1333.jpg,이 가게에서 한우 우족 1개의 가격은 얼마인가요?,"30,000원","10,000원","20,000원","15,000원",d,d,d,True,"15,000원","15,000원"
+train_1334.jpg,train/train_1334.jpg,이 공기청정기 제품의 모델명은 무엇인가요?,BX142N9080SD,AX142N9080SD,BX142M9080SD,AX142M9080SD,b,b,b,True,AX142N9080SD,AX142N9080SD
+train_1346.jpg,train/train_1346.jpg,"이 음식점 간판과 안내문에 따르면, 주류 가격은 얼마입니까?","5,000원","4,000원","1,000원","3,000원",d,d,d,True,"3,000원","3,000원"
+train_1353.jpg,train/train_1353.jpg,AGF Blendy 포션 커피 뚜껑을 어떻게 열라고 안내하고 있나요?,포션을 전자레인지에 돌려 열기,포션을 흔들어서 열기,"포션의 뚜껑을 잡고, 아래로 접어 열기","포션의 뚜껑을 잡고, 위로 접어 천천히 열기",d,d,d,True,"포션의 뚜껑을 잡고, 위로 접어 천천히 열기","포션의 뚜껑을 잡고, 위로 접어 천천히 열기"
+train_1357.jpg,train/train_1357.jpg,현대카드 컬처프로젝트 30 공연은 언제 열리나요?,7월 20일 오후 6시,7월 15일 오후 7시 30분,7월 10일 오후 5시,8월 1일 오후 8시,b,b,b,True,7월 15일 오후 7시 30분,7월 15일 오후 7시 30분
+train_1376.jpg,train/train_1376.jpg,비상호출 버튼을 사용할 때 주의사항으로 옳은 것은 무엇인가요?,장난으로 비상스위치를 자주 눌러도 된다.,승강기 내에서 뛰지 말고 문에 기대거나 강제로 열려고 하지 말아야 한다.,고장 시에는 아무 대응을 하지 말아야 한다.,비상호출 버튼은 평상시에도 자주 눌러야 한다.,b,b,b,True,승강기 내에서 뛰지 말고 문에 기대거나 강제로 열려고 하지 말아야 한다.,승강기 내에서 뛰지 말고 문에 기대거나 강제로 열려고 하지 말아야 한다.
+train_1387.jpg,train/train_1387.jpg,이 이미지 속 '디어 마이 히어로' 아래에 적힌 문구 중 올바른 것은 무엇인가요?,"최초의 전장, 홀로 남겨진 병사","최후의 전장, 홀로 남겨진 병사","최후의 전장, 함께 남겨진 병사","최초의 전장, 함께 남겨진 병사",b,b,b,True,"최후의 전장, 홀로 남겨진 병사","최후의 전장, 홀로 남겨진 병사"
+train_1389.jpg,train/train_1389.jpg,이 과자의 1회 제공량 당 열량은 얼마인가요?,176 kcal,350 kcal,112 kcal,22 kcal,c,c,c,True,112 kcal,112 kcal
+train_1392.jpg,train/train_1392.jpg,이 화면에서 '실격'이라는 단어 옆에 적혀 있는 문구는 무엇인가요?,출발 위치를 확인하세요!,조금만 더 빨리!,성공! 출발하세요!,두둥... 부정출발!,d,d,d,True,두둥... 부정출발!,두둥... 부정출발!
+train_1402.jpg,train/train_1402.jpg,이 건물에 있는 피자 가게의 이름은 무엇인가요?,Pizza Place,Flour Tomato Cheese,Tomato Bar,Blue Nomad,b,b,b,True,Flour Tomato Cheese,Flour Tomato Cheese
+train_1417.jpg,train/train_1417.jpg,이 건물에 있는 전광판에 표시된 시간은 무엇인가요?,08:45,10:15,09:36,11:00,c,c,c,True,09:36,09:36
+train_1437.jpg,train/train_1437.jpg,이 선반에 진열된 상품 중에서 Mini KeyRing POM POM의 가격은 얼마인가요?,$19.99,$14.99,$12.99,$9.99,c,c,c,True,$12.99,$12.99
+train_1457.jpg,train/train_1457.jpg,SSU 취업 비상구 프로그램에서 제공하지 않는 서비스는 무엇인가요?,"구직역량강화 (서류, 면접, 인적성검사)","직무역량강화 (취업동아리, 공모전)",1:1 상담 (개인별 컨설팅),무료 취업 알선 서비스,d,d,d,True,무료 취업 알선 서비스,무료 취업 알선 서비스
+train_1474.jpg,train/train_1474.jpg,칠렉스 24 매장에서만 특별하게 만나볼 수 있는 제품은 무엇인가요?,칠렉스 제품,전자담배,프리미엄 커피,핫핸드,a,a,a,True,칠렉스 제품,칠렉스 제품
+train_1495.jpg,train/train_1495.jpg,사진 속 과자 봉지에 적힌 글자는 무엇인가요?,Corn Snack,Potato Crisp,Oatmeal Cookie,Healthy Chips,b,b,b,True,Potato Crisp,Potato Crisp
+train_1497.jpg,train/train_1497.jpg,이 안내문에 적힌 요청 사항은 무엇인가요?,문을 열어주세요,창문을 열어주세요,창문을 닫아주세요,문을 닫아주세요,d,d,d,True,문을 닫아주세요,문을 닫아주세요
+train_1528.jpg,train/train_1528.jpg,사진 속 상점 중 여성 의류 매장의 이름은 무엇인가요?,광주은행,해담 약국,Pharmacy,CROCODILE LADIES,d,d,d,True,CROCODILE LADIES,CROCODILE LADIES
+train_1529.jpg,train/train_1529.jpg,이 과자 한 개(20g)의 열량은 얼마인가요?,102 kcal,160 kcal,200 kcal,54 kcal,a,a,a,True,102 kcal,102 kcal
+train_1535.jpg,train/train_1535.jpg,이 이미지에 보이는 휴대폰 케이스 중 '아이폰 15 프로 맥스 호환용' 제품의 가격은 얼마인가요?,"\3,000","\2,000","\5,000","\4,000",a,a,a,True,"\3,000","\3,000"
+train_1539.jpg,train/train_1539.jpg,사진 속 액자에 적힌 문구는 무엇입니까?,"책 한 권, 음반 한 장, 모두의 노력으로 유지됩니다.","책 두 권, 음반 두 장, 모두의 신뢰로 유지됩니다.","책 한 권, 음반 한 장, 모두의 신뢰로 유지됩니다.","책 한 권, 음반 한 장, 모두의 약속으로 유지됩니다.",c,c,c,True,"책 한 권, 음반 한 장, 모두의 신뢰로 유지됩니다.","책 한 권, 음반 한 장, 모두의 신뢰로 유지됩니다."
+train_1555.jpg,train/train_1555.jpg,사진에 보이는 간판에 적힌 장소 이름은 무엇인가요?,新宿一丁目 (Shinjuku 1),京都四丁目 (Kyoto 4),銀座三丁目 (Ginza 3),?谷二丁目 (Shibuya 2),c,c,c,True,銀座三丁目 (Ginza 3),銀座三丁目 (Ginza 3)
+train_1569.jpg,train/train_1569.jpg,이 지하철역의 이름은 무엇인가요?,강남역,미금역,정자역,수서역,c,c,c,True,정자역,정자역
+train_1575.jpg,train/train_1575.jpg,이 건물 외벽에 적힌 글씨 중 일부로 보이는 것은 무엇인가요?,INCHEON,BUSAN,GANGNAM,SEOUL,c,c,c,True,GANGNAM,GANGNAM
+train_1583.jpg,train/train_1583.jpg,이미지 속 '인스티튜트'가 공지한 내일 교육 주제는 무엇인가요?,레버리지의 위험성 실전편,주식 투자 전략,시장 분석 방법,레버리지의 기본 개념,a,a,a,True,레버리지의 위험성 실전편,레버리지의 위험성 실전편
+train_1607.jpg,train/train_1607.jpg,옷에 붙어 있는 패치에 적힌 글자는 무엇인가요?,DARE,ADER,DEAR,READ,b,b,b,True,ADER,ADER
+train_1623.jpg,train/train_1623.jpg,이 건물 옆에 있는 계단의 이름은 무엇인가요?,서울시 계단,비계식 계단,108계단 경사형 승강기,용산산대,c,c,c,True,108계단 경사형 승강기,108계단 경사형 승강기
+train_1628.jpg,train/train_1628.jpg,이 사진에 보이는 간판 중 '닥터클린의원'에서 제공하는 주요 서비스는 무엇인가요?,피부과 및 토익 강의,한의원 진료,영어 학원,일반의원 및 피부과,d,d,d,True,일반의원 및 피부과,일반의원 및 피부과
+train_1634.jpg,train/train_1634.jpg,이 자동차의 번호판에 적힌 번호는 무엇인가요?,727로6687,727나6687,727러6687,727더6687,c,c,c,True,727러6687,727러6687
+train_1637.jpg,train/train_1637.jpg,이 건물에 있는 간판 중 커피를 판매하는 곳의 이름은 무엇인가요?,감자동물병원,EDUYA COFFEE,EDIYA COFFEE,EDIVA COFFEE,c,c,c,True,EDIYA COFFEE,EDIYA COFFEE
+train_1646.jpg,train/train_1646.jpg,이 식당을 자주 찾는 사람은 누구인가요?,김철수님,임영웅님,박지민님,이수민님,b,b,b,True,임영웅님,임영웅님
+train_1649.jpg,train/train_1649.jpg,이 표지판에서 '절대 주차금지'가 적용되는 대상은 무엇인가요?,외부 차량,내부 차량,오토바이,자전거,a,a,a,True,외부 차량,외부 차량
+train_1651.jpg,train/train_1651.jpg,이 가게에서 판매하는 음식이 아닌 것은 무엇인가요?,호떡,떡볶이,과배기,와플,b,b,b,True,떡볶이,떡볶이
+train_1671.jpg,train/train_1671.jpg,이 이미지에 적힌 행사 이름은 무엇인가요?,BIND pop-up SALE,BIND pop-up FESTIVAL,BIND pop-up STORE,BIND pop-up MARKET,d,d,d,True,BIND pop-up MARKET,BIND pop-up MARKET
+train_1685.jpg,train/train_1685.jpg,이 사진에 나온 'NEW 남부극장'은 어느 시장 안에 위치한 시설인가요?,도깨비야시장,남대문시장,부산자갈치시장,광장시장,a,a,a,True,도깨비야시장,도깨비야시장
+train_1717.jpg,train/train_1717.jpg,사진 속 '청정원 Aglio olio' 파스타 소스의 가격은 얼마인가요?,"8,300원","10,500원","6,950원","12,000원",b,b,b,True,"10,500원","10,500원"
+train_1729.jpg,train/train_1729.jpg,이 건물의 주소는 무엇인가요?,테헤란로 172,테헤란로 271,테헤란로 127,테헤란로 217,d,d,d,True,테헤란로 217,테헤란로 217
+train_1731.jpg,train/train_1731.jpg,이 사진에 보이는 간판의 한자 이름은 무엇인가요?,密林??,密會館,密碼學校,秘密書店,b,b,b,True,密會館,密會館
+train_1746.jpg,train/train_1746.jpg,사진 속 안내문에서 8월 일정과 관련하여 '실습 강의'는 어떤 특징을 가지고 있나요?,시험 준비를 위한 특별 강의이다,실습 중심으로 적용하고 익히는 시간이다,자율 학습 시간을 의미한다,이론 중심으로 개념을 익히는 시간이다,b,b,b,True,실습 중심으로 적용하고 익히는 시간이다,실습 중심으로 적용하고 익히는 시간이다
+train_1782.jpg,train/train_1782.jpg,이 과자의 유통기한은 언제인가요?,2027.01.15 까지,2025.12.31 까지,2026.06.30 까지,2024.10.10 까지,a,a,a,True,2027.01.15 까지,2027.01.15 까지
+train_1783.jpg,train/train_1783.jpg,이 사진에서 신호등이 어떤 색으로 켜져 있나요?,파란색,노란색,빨간색,초록색,c,c,c,True,빨간색,빨간색
+train_1792.jpg,train/train_1792.jpg,이 건물에 입주해 있는 '이밀음 치과'는 어떤 종류의 의료기관인가요?,피부과,내과,치과,성형외과,c,c,c,True,치과,치과
+train_1794.jpg,train/train_1794.jpg,사진 속 부동산 간판에 적힌 전화번호는 무엇인가요?,02-1234-5678,010-6263-7744,010-9876-5432,501-0008,d,b,b,False,501-0008,010-6263-7744
+train_1804.jpg,train/train_1804.jpg,'오늘 하루가' 식당의 영업 시작 시간은 언제인가요?,오전 7시,오전 10시,오후 10시,오후 7시,b,b,b,True,오전 10시,오전 10시
+train_1814.jpg,train/train_1814.jpg,이 이미지 속 원기둥에 적힌 문구 중 올바른 문구는 무엇인가요?,GROW STRONGER SHINE FOREVER,GROW TOGETHER SHINE FOREVER,GROW TOGETHER SHINE FOREVER!,GROW TOGETHER SHINE TOGETHER,b,b,b,True,GROW TOGETHER SHINE FOREVER,GROW TOGETHER SHINE FOREVER
+train_1820.jpg,train/train_1820.jpg,이 악보에 수록된 곡의 제목은 무엇인가요?,우주를 줄게,붉은 행성,추억의 노래,별빛 아래서,a,a,a,True,우주를 줄게,우주를 줄게
+train_1844.jpg,train/train_1844.jpg,이 문이 위치한 곳은 어디인가요?,7층 공조기계실,3층 전기실,5층 회의실,1층 사무실,a,a,a,True,7층 공조기계실,7층 공조기계실
+train_1880.jpg,train/train_1880.jpg,이 건물 3층에 있는 학원 이름은 무엇인가요?,빌리언EM어학원,킹 당구클럽,리틀킹학원,기탄 사고력교실,c,c,c,True,리틀킹학원,리틀킹학원
+train_1900.jpg,train/train_1900.jpg,이 건물에 있는 '인투학원'에서 전문적으로 가르치는 과목은 무엇인가요?,초중고 영어 전문,부동산 중개 전문,음악 전문,초중고 수학 전문,d,d,d,True,초중고 수학 전문,초중고 수학 전문
+train_1913.jpg,train/train_1913.jpg,이 차량에서 판매하는 음식은 무엇인가요?,찹쌀떡,순대포착,떡볶이,찰순대,d,d,d,True,찰순대,찰순대
+train_1919.jpg,train/train_1919.jpg,이 버스 정류장의 이름은 무엇인가요?,감동 hair salon,황금 8244,베러 먼데이 커피,중흥 1지구 더원시그니처중문,d,d,d,True,중흥 1지구 더원시그니처중문,중흥 1지구 더원시그니처중문
+train_1921.jpg,train/train_1921.jpg,이 광고판에서 TVING 구독료는 얼마라고 적혀 있나요?,"월 2,900원","월 4,900원","월 5,000원","월 3,900원",d,d,d,True,"월 3,900원","월 3,900원"
+train_1927.jpg,train/train_1927.jpg,가게 간판에 적힌 상호명은 무엇인가요?,Billiard,JOODANG,K2,한식포차,b,b,b,True,JOODANG,JOODANG
+train_1928.jpg,train/train_1928.jpg,이 사진 속 작은 건물에 적혀 있는 상호명은 무엇인가요?,스니커즈 리폼,스니커즈 클리닝,구두수선 열쇠,신발 세탁소,a,c,c,False,스니커즈 리폼,구두수선 열쇠
+train_1939.jpg,train/train_1939.jpg,이 봉투에 적힌 'NO STAMP REQUIRED' 문구의 의미는 무엇인가요?,우편물이 손상되지 않도록 주의하라는 뜻이다,우편물을 빠르게 배달하라는 지시이다,우편물이 국제 배송임을 나타낸다,우편 요금이 선불로 지불되었음을 의미한다,d,d,d,True,우편 요금이 선불로 지불되었음을 의미한다,우편 요금이 선불로 지불되었음을 의미한다
+train_1940.jpg,train/train_1940.jpg,이 사진 속 노란색 경고문에 적힌 내용으로 올바른 것은 무엇인가요?,미끄럼주의 바닥이 미끄러워 넘어질 위험이 있습니다. 주의 해 주세요.,화재주의 불이 날 위험이 있습니다. 조심해 주세요.,출입금지 안전을 위해 출입을 금합니다.,낙하주의 물건이 떨어질 위험이 있습니다. 주의 바랍니다.,a,a,a,True,미끄럼주의 바닥이 미끄러워 넘어질 위험이 있습니다. 주의 해 주세요.,미끄럼주의 바닥이 미끄러워 넘어질 위험이 있습니다. 주의 해 주세요.
+train_1961.jpg,train/train_1961.jpg,이 사전투표소가 위치한 장소는 어디인가요?,2층 대회의실,3층 강당,1층 로비,지하 1층 회의실,a,a,a,True,2층 대회의실,2층 대회의실
+train_1976.jpg,train/train_1976.jpg,이 포스터에서 안내하는 투어의 소요 시간은 얼마인가요?,4시간,2시간,1시간,3시간,d,d,d,True,3시간,3시간
+train_1980.jpg,train/train_1980.jpg,이 사진에 보이는 매장의 상호명은 무엇인가요?,PAUL BASSETT,NEW ARRIVAL / 신제품,TAMIYA,LIVING PARK,c,c,c,True,TAMIYA,TAMIYA
+train_1983.jpg,train/train_1983.jpg,이미지에 보이는 'NEW 베이직 스테인리스 텀블러'의 가격은 얼마인가요?,"30,000","15,000","20,000","25,000",d,d,d,True,"25,000","25,000"
+train_1992.jpg,train/train_1992.jpg,CU 출입문이 어디에 있다는 안내문에 적힌 내용은 무엇인가요?,CU 출입문은 건물 입구에 있습니다,CU 출입문은 지하에 있습니다,CU 출입문은 옆 골목에 있습니다,CU 출입문은 2층에 있습니다,a,a,a,True,CU 출입문은 건물 입구에 있습니다,CU 출입문은 건물 입구에 있습니다
+train_2018.jpg,train/train_2018.jpg,이 간판에 적힌 회사 이름 중 옳지 않은 것은 무엇인가요?,(무)무진산업,(주)다온테크,(주)다온산업,광전물산 (주),c,c,c,True,(주)다온산업,(주)다온산업
+train_2019.jpg,train/train_2019.jpg,이 도로에서 제한 속도는 얼마인가요?,30km/h,80km/h,50km/h,60km/h,a,a,a,True,30km/h,30km/h
+train_2022.jpg,train/train_2022.jpg,이 편의점에서 사용할 수 있다고 안내한 지원금은 무엇인가요?,농업 지원금,고유가 지원금,교육 지원금,청년 지원금,b,b,b,True,고유가 지원금,고유가 지원금
+train_2042.jpg,train/train_2042.jpg,분리수거 기본규칙에 따르면 남은 음료는 어디에 비워야 하나요?,일반 쓰레기통,음식물 쓰레기통,음료수거통,재활용 쓰레기통,c,c,c,True,음료수거통,음료수거통
+train_2066.jpg,train/train_2066.jpg,왼쪽에 놓여진 책 제목은 무엇인가요?,파이썬 프로그래밍,플러터 생존코딩,인공지능 입문,게임 기획 스쿨,d,d,d,True,게임 기획 스쿨,게임 기획 스쿨
+train_2077.jpg,train/train_2077.jpg,2층 화장실을 이용하려면 어떻게 해야 하나요?,엘리베이터를 타세요,직진해서 가세요,계단을 이용하세요,화장실은 1층에 있습니다,c,c,c,True,계단을 이용하세요,계단을 이용하세요
+train_2080.jpg,train/train_2080.jpg,대경사과원예농협에서 광고하는 정기예탁금의 최고 연 이자율은 얼마인가요?,3.5%,5.0%,4.0%,2.5%,a,a,a,True,3.5%,3.5%
+train_2092.jpg,train/train_2092.jpg,"사진 속 상품 중 1,000원에 판매되는 제품은 무엇인가요?",그때그 달고나 HANDMADE,팝핑 달고나,수제 달고나,달고나 크래커,b,b,b,True,팝핑 달고나,팝핑 달고나
+train_2093.jpg,train/train_2093.jpg,이 소화전 사용법 중 3단계에 해당하는 것은 무엇인가요?,밸브 열기,호스 빼내기,밸브 닫기,불끄기,d,d,d,True,불끄기,불끄기
+train_2096.jpg,train/train_2096.jpg,이 사진에서 시식용 빵 옆에 놓여 있는 휴지 상자에 적힌 영어 단어는 무엇인가요?,purepiece,tissuebox,breadbox,freshpiece,a,a,a,True,purepiece,purepiece
+train_2099.jpg,train/train_2099.jpg,사진 속 두 유니폼에 적힌 축구 클럽 이름은 무엇인가요?,REAL MADRID,FC BAYERN MUNCHEN,MANCHESTER UNITED,FC BARCELONA,b,b,b,True,FC BAYERN MUNCHEN,FC BAYERN MUNCHEN
+train_2106.jpg,train/train_2106.jpg,이 음식점 다미에서 판매하지 않는 메뉴는 무엇인가요?,오징어볶음,된장찌개볶음,제육볶음,돼지찌개,b,b,b,True,된장찌개볶음,된장찌개볶음
+train_2109.jpg,train/train_2109.jpg,이 이미지에 보이는 NH농협캐피탈의 홍보 문구는 무엇인가요?,"금융을 더 쉽게, 더 빠르게",금융의 새로운 시작,당신의 꿈을 응원합니다,더 나은 내일을 위한 금융,d,a,a,False,더 나은 내일을 위한 금융,"금융을 더 쉽게, 더 빠르게"
+train_2113.jpg,train/train_2113.jpg,이 지하철역 안내판에 '東口地下通路'는 무슨 뜻인가요?,동쪽 출구 지상 통로,서쪽 출구 지하 통로,동쪽 출구 지하 통로,서쪽 출구 지상 통로,c,c,c,True,동쪽 출구 지하 통로,동쪽 출구 지하 통로
+train_2145.jpg,train/train_2145.jpg,이미지에 나온 약 중에서 'Ramipril'의 1.25mg 용량에 해당하는 알약의 색상은 무엇인가요?,분홍색과 흰색,노란색과 흰색,초록색과 흰색,파란색과 흰색,b,b,b,True,노란색과 흰색,노란색과 흰색
+train_2147.jpg,train/train_2147.jpg,사진에 보이는 옷 포장지에 적힌 '위너또또브이크롭 반팔티'의 색상은 무엇인가요?,검 백 파 2컬러,흰 검 회색 소라 4컬러,검 백 파 3컬러,흰 검 소라 핑 4컬러,b,b,b,True,흰 검 회색 소라 4컬러,흰 검 회색 소라 4컬러
+train_2149.jpg,train/train_2149.jpg,이 가게에서 떡볶이 가격은 얼마인가요?,6000원,3500원,5000원,4000원,d,d,d,True,4000원,4000원
+train_2160.jpg,train/train_2160.jpg,이 선반에 적힌 문구 중 '서로 함께 성장하고 나아가기 위한 캠페인!' 다음에 나오는 문구는 무엇인가요?,함께하는 행복,SSAFY TOGETHER,건강한 사회,미래를 여는 힘,b,b,b,True,SSAFY TOGETHER,SSAFY TOGETHER
+train_2179.jpg,train/train_2179.jpg,이미지에 적힌 문구 중에서 '지금 어디에 있나요?'라는 질문에 해당하는 영어 문장은 무엇인가요?,WHERE ARE YOU NOW?,HOW ARE YOU TODAY?,WHERE IS THE GRAY?,WHAT COLOR IS THIS?,a,a,a,True,WHERE ARE YOU NOW?,WHERE ARE YOU NOW?
+train_2205.jpg,train/train_2205.jpg,이재모피자에서 새로 출시한 메뉴의 이름은 무엇인가요?,OVEN CARBONARA Cream Spaghetti,치즈 스테이크 피자,마르게리타 피자,페퍼로니 피자,a,a,a,True,OVEN CARBONARA Cream Spaghetti,OVEN CARBONARA Cream Spaghetti
+train_2250.jpg,train/train_2250.jpg,사진 속 왼쪽 건물 위에 적힌 호텔 이름은 무엇인가요?,TOSEI,ラオケ きねこ,APA HOTEL,TOKYU M,c,c,c,True,APA HOTEL,APA HOTEL
+train_2254.jpg,train/train_2254.jpg,사진 속에 보이는 '모락셀라' 제품은 어떤 용도로 사용되는 제품인가요?,세탁 세제,냄새제거 부스터,손 세정제,섬유 유연제,b,b,b,True,냄새제거 부스터,냄새제거 부스터
+train_2258.jpg,train/train_2258.jpg,이 전광판에 표시된 다음 역 이름은 무엇인가요?,신주쿠,닛뽀리,우에노,도쿄,b,b,b,True,닛뽀리,닛뽀리
+train_2260.jpg,train/train_2260.jpg,이 카페에서 '크루아상'의 가격은 얼마인가요?,2.8,3.5,6.0,4.0,b,b,b,True,3.5,3.5
+train_2266.jpg,train/train_2266.jpg,이 사진에 보이는 가게의 이름은 무엇인가요?,GANGNAM BAKERY,STARBUCKS,BRICKSAND,BRICKSAND GANGNAM,d,d,d,True,BRICKSAND GANGNAM,BRICKSAND GANGNAM
+train_2284.jpg,train/train_2284.jpg,이 쿠키 포장지에 적힌 초코칩 함유량은 얼마인가요?,초코칩 5.25% 함유,초코칩 10% 함유,초코칩 7.5% 함유,초코칩 3.69% 함유,d,d,d,True,초코칩 3.69% 함유,초코칩 3.69% 함유
+train_2292.jpg,train/train_2292.jpg,사진 속 '뉴욕 치즈케이크 초코볼' 제품에는 몇 개입이 적혀 있나요?,10개입,6개입,4개입,8개입,b,b,b,True,6개입,6개입
+train_2303.jpg,train/train_2303.jpg,이 간판에서 제공하는 서비스는 무엇인가요?,눈썹 문신 새로 하기,눈썹 문신 색상 변경,기존 눈썹 문신 수정 및 지우기,눈썹 문신 제거만,c,c,c,True,기존 눈썹 문신 수정 및 지우기,기존 눈썹 문신 수정 및 지우기
+train_2311.jpg,train/train_2311.jpg,이 제품의 주요 성분은 무엇인가요?,"국화 80%, 사과 20%","홍차 50%, 자몽 50%","녹차 70%, 레몬 30%","장미 60%, 라임 40%",a,a,a,True,"국화 80%, 사과 20%","국화 80%, 사과 20%"
+train_2334.jpg,train/train_2334.jpg,이 식당 메뉴판에서 '鐵板豆腐'의 가격은 얼마인가요?,70,60,50,110,b,b,b,True,60,60
+train_2349.jpg,train/train_2349.jpg,사진 속 365 다가온의원이 위치한 층은 어디인가요?,4층,3층,2층,1층,b,b,b,True,3층,3층
+train_2350.jpg,train/train_2350.jpg,이 건물의 1층에 있는 편의점은 어떤 브랜드인가요?,GS25,7-Eleven,Ministop,CU,d,d,d,True,CU,CU
+train_2355.jpg,train/train_2355.jpg,이 이미지에 보이는 'best sleep'이라는 문구가 적힌 물건은 무엇인가요?,책,가방,파우치,컵,c,c,c,True,파우치,파우치
+train_2374.jpg,train/train_2374.jpg,이 식당의 영업시간은 언제부터 언제까지인가요?,오전 11시부터 오후 9시 30분까지,오전 10시부터 오후 10시까지,오전 9시부터 오후 8시까지,오전 12시부터 오후 10시까지,a,a,a,True,오전 11시부터 오후 9시 30분까지,오전 11시부터 오후 9시 30분까지
+train_2376.jpg,train/train_2376.jpg,이 주차장의 평일 운영 시간은 언제부터 언제까지인가요?,토요일 07:00 ~ 17:00,평일 06:00 ~ 22:00,평일 07:00 ~ 17:00,토요일 06:00 ~ 22:00,b,b,b,True,평일 06:00 ~ 22:00,평일 06:00 ~ 22:00
+train_2380.jpg,train/train_2380.jpg,이 차량 내비게이션 화면에 표시된 도로 이름은 무엇인가요?,서동구 유성대로,유성구 서동대로,동서구 유성대로,유성구 동서대로,d,d,d,True,유성구 동서대로,유성구 동서대로
+train_2386.jpg,train/train_2386.jpg,사진 속 빨간색 표지판에 적힌 문구는 무엇인가요?,에스원,CCTV 설치,경비 안내,보안 경비,a,a,a,True,에스원,에스원
+train_2389.jpg,train/train_2389.jpg,이 사진 속 빨간색 표지판에 적힌 문구는 무엇인가요?,주차금지,보행자전용,차량통제,출입금지,a,a,a,True,주차금지,주차금지
+train_2392.jpg,train/train_2392.jpg,이 휴대폰 화면에는 어떤 음식점 이름이 보이나요?,삼성동 맛집,부산 식당,서울 스테이크,버두사당점 2호점,d,d,d,True,버두사당점 2호점,버두사당점 2호점
+train_2393.jpg,train/train_2393.jpg,이 승강장 표지판에 표시된 노선 중에 포함되지 않은 도시는 어디인가요?,목포,진주,부산,서울,d,d,d,True,서울,서울
+train_2398.jpg,train/train_2398.jpg,'코드코인 노래연습장'의 영업 시작 시간은 몇 시인가요?,오후 1시,오전 10시,오후 12시,오전 11시,c,c,c,True,오후 12시,오후 12시
+train_2452.jpg,train/train_2452.jpg,제주 필리 포크 바게뜨 샌드위치의 스파이시 맛은 어떤 특징을 가지고 있나요?,매콤달달 스파이시,달콤짭짤 오리지널,달달한 맛만 있는,매운맛만 강한,a,a,a,True,매콤달달 스파이시,매콤달달 스파이시
+train_2463.jpg,train/train_2463.jpg,오른쪽 화면에서 10번째 프레임의 점수는 얼마인가요?,70,78,87,108,c,d,d,False,87,108
+train_2470.jpg,train/train_2470.jpg,'혼잡구간' 안내문에 적힌 안전하게 이동하는 방법은 무엇인가요?,서둘러 뛰어가야 한다,빠르게 뛰어 이동하기,밀거나 뛰지 말고 질서있게 이동하기,서로 밀치며 이동하기,c,c,c,True,밀거나 뛰지 말고 질서있게 이동하기,밀거나 뛰지 말고 질서있게 이동하기
+train_2479.jpg,train/train_2479.jpg,"출입문에 붙어 있는 안내문에 따르면, 어떤 문을 사용해야 하나요?",출입문을 사용하지 말아야 한다,후문 출입문을 사용해야 한다,모든 출입문을 사용할 수 있다,정문 출입문을 사용해야 한다,d,d,d,True,정문 출입문을 사용해야 한다,정문 출입문을 사용해야 한다
+train_2483.jpg,train/train_2483.jpg,이 이미지에 보이는 제품 브랜드명은 무엇인가요?,rvm,rbo,rb n,rbm,d,d,d,True,rbm,rbm
+train_2484.jpg,train/train_2484.jpg,이 건물 5층에 위치한 회사의 이름은 무엇인가요?,(주)위드바이스,법무법인 여정,법무법인 엘리트,뉴욕치과,b,b,b,True,법무법인 여정,법무법인 여정
+train_2486.jpg,train/train_2486.jpg,이 노란색 안내판에 적힌 문구는 무엇인가요?,청소중,화재경보,출입금지,미끄럼주의,d,d,d,True,미끄럼주의,미끄럼주의
+train_2487.jpg,train/train_2487.jpg,영수증에 적혀 있는 바닐라라떼 가격은 얼마인가요?,"6,000","4,500","5,500","5,000",c,d,d,False,"5,500","5,000"
+train_2506.jpg,train/train_2506.jpg,이 사진 속 푸른색 아치 구조물에 적힌 글귀 중 옳은 것은 무엇인가요?,유성 온천,서울 타워,부산 해변,제주 올레길,a,a,a,True,유성 온천,유성 온천
+train_2508.jpg,train/train_2508.jpg,사진 속 과자의 가격은 얼마인가요?,"3,000원","2,500원","3,900원","4,500원",a,c,c,False,"3,000원","3,900원"
+train_2516.jpg,train/train_2516.jpg,이 초콜릿의 브랜드 이름은 무엇인가요?,bon o ban,bon o bon,bon o bun,bon o bom,b,b,b,True,bon o bon,bon o bon
+train_2541.jpg,train/train_2541.jpg,이 표지판에 적힌 '식당 출구' 표시는 어느 방향을 가리키고 있나요?,위쪽,아래쪽,오른쪽,왼쪽,d,d,d,True,왼쪽,왼쪽
+train_2552.jpg,train/train_2552.jpg,이 부동산 매물 중에서 '물건 접수 상담문의'가 적혀 있는 항목은 무엇인가요?,월세 단독주택 1천/40,매매 래미안장전 9억6천,매매 임대 물건 접수 상담문의,매매 래미안장전 9억4천,c,c,c,True,매매 임대 물건 접수 상담문의,매매 임대 물건 접수 상담문의
+train_2553.jpg,train/train_2553.jpg,이 사진에 보이는 버스에 적힌 회사 이름은 무엇인가요?,예향고속관광,한양고속관광,서울고속관광,대한고속관광,a,a,a,True,예향고속관광,예향고속관광
+train_2560.jpg,train/train_2560.jpg,이 제품들의 가격은 얼마인가요?,3000원,4000원,3500원,4500원,c,c,c,True,3500원,3500원
+train_2561.jpg,train/train_2561.jpg,사진 속 전광판에 적힌 문구는 무엇인가요?,출입문 주의,대형 공기청정기 작동 중,모니터 미운영 (선로 미사용),도봉산 장암 방향,c,c,c,True,모니터 미운영 (선로 미사용),모니터 미운영 (선로 미사용)
+train_2565.jpg,train/train_2565.jpg,사진 속 오토바이 번호판에 적힌 번호는 무엇인가요?,타 3737,경기 9999,부산 5678,서울 1234,a,a,a,True,타 3737,타 3737
+train_2567.jpg,train/train_2567.jpg,이 전신주에 부착된 장비를 관리하려면 어디에 연락해야 하나요?,"서울시 강남구 1820 주간 1111-2222, 야간 3333-4444","강남구 역삼1동 1820 주간 1234-5678, 야간 8765-4321","강남구 역삼1동 1820 주간 3423-8606, 야간 3423-6000","역삼동 1번지 1820 주간 5555-6666, 야간 7777-8888",c,c,c,True,"강남구 역삼1동 1820 주간 3423-8606, 야간 3423-6000","강남구 역삼1동 1820 주간 3423-8606, 야간 3423-6000"
+train_2596.jpg,train/train_2596.jpg,이 건물에 적힌 상호명 중 올바른 것은 무엇인가요?,상원빌딩,상원빌딩지,상원빌딩지하1층,상원빌딩지하,a,a,a,True,상원빌딩,상원빌딩
+train_2616.jpg,train/train_2616.jpg,이 건물 2층에 있는 곳은 무엇인가요?,치과의원,약국,마트,카페,a,a,a,True,치과의원,치과의원
+train_2635.jpg,train/train_2635.jpg,이 음료수 캔에 적혀 있는 제품 이름은 무엇인가요?,고향집 식혜,서울우유,초코에몽,칸타타,a,a,a,True,고향집 식혜,고향집 식혜
+train_2640.jpg,train/train_2640.jpg,이 메모지에 적힌 글귀는 무엇인가요?,ICT 운영실 좋은 하루~,ICT 관리실 좋은 하루~,ICT 관리실 힘내세요!,ICT 운영실 힘내세요!,a,a,a,True,ICT 운영실 좋은 하루~,ICT 운영실 좋은 하루~
+train_2656.jpg,train/train_2656.jpg,이 자동차의 번호판에 적힌 번호는 무엇인가요?,5JHG234,7CKH348,9PLM876,8DKL572,b,b,b,True,7CKH348,7CKH348
+train_2657.jpg,train/train_2657.jpg,이 지하철 노선 안내에서 '동대신' 역의 역번호는 무엇인가요?,108,105,110,107,a,a,a,True,108,108
+train_2663.jpg,train/train_2663.jpg,이 가게에서 제공하는 와이파이 비밀번호는 무엇인가요?,1811BANAPRESSO,BANAPRESSO1811,18111111,BANAPRESSO,c,c,c,True,18111111,18111111
+train_2680.jpg,train/train_2680.jpg,이미지 속 가게에서 제공하는 음식 종류는 무엇인가요?,Pasta,Sushi,Fried Chicken,Pizza,c,c,c,True,Fried Chicken,Fried Chicken
+train_2684.jpg,train/train_2684.jpg,이미지에 적힌 'dust box'는 무엇을 의미하나요?,쓰레기통,진공 청소기,먼지 제거기,상자 포장,a,c,c,False,쓰레기통,먼지 제거기
+train_2706.jpg,train/train_2706.jpg,이 이미지 속 증명서의 제목은 무엇인가요?,골프 클럽 안내서,홀인원 증명서,골프 대회 안내문,회원 가입 신청서,b,b,b,True,홀인원 증명서,홀인원 증명서
+train_2707.jpg,train/train_2707.jpg,파이론 전망대 및 박물관(Pylon Lookout & Museum)의 오늘 마지막 입장 시간은 언제인가요?,정오 12시,오후 3시 30분,오후 5시,오전 10시,b,b,b,True,오후 3시 30분,오후 3시 30분
+train_2712.jpg,train/train_2712.jpg,코드 3-12에서 생성한 모델의 종류는 무엇인가요?,DecisionTreeClassifier(),SVC(),KNeighborsClassifier(),RandomForestClassifier(),a,a,a,True,DecisionTreeClassifier(),DecisionTreeClassifier()
+train_2719.jpg,train/train_2719.jpg,이 지하철역 안내판에 표시된 동해선의 다음 역이 아닌 것은 무엇인가요?,교대,부전,서면,재송,c,c,c,True,서면,서면
+train_2725.jpg,train/train_2725.jpg,사진 속에서 아침 11시까지 판매하는 모닝커피 아메리카노의 가격은 얼마인가요?,"3,900원","2,500원","4,500원","1,900원",d,d,d,True,"1,900원","1,900원"
+train_2728.jpg,train/train_2728.jpg,사진 속 안내문에 따르면 CCTV 촬영 중일 때 어떤 조치가 이루어지나요?,매장 내 모든 고객에게 알림이 갑니다.,도난 발생 시 즉시 경고 방송이 나갑니다.,MD 분실 시 자료화면을 경찰에 제공 중입니다.,사고 발생 시 보험 처리가 자동으로 됩니다.,c,c,c,True,MD 분실 시 자료화면을 경찰에 제공 중입니다.,MD 분실 시 자료화면을 경찰에 제공 중입니다.
+train_2730.jpg,train/train_2730.jpg,이 음료수 캔에 적힌 제품명은 무엇인가요?,애플망고 스마일,스마일 망고 애플,애플 망고 스마일,스마일 애플 망고,d,c,c,False,스마일 애플 망고,애플 망고 스마일
+train_2733.jpg,train/train_2733.jpg,이 비행기 좌석 앞쪽에 꽂혀 있는 안내책자에는 어떤 항공기 기종이 적혀 있나요?,B777-300,A380-800,B737-900,A350-900,a,a,a,True,B777-300,B777-300
+train_2734.jpg,train/train_2734.jpg,"사진 속 안내문에 따르면, 이 문은 왜 이용이 제한되나요?",실내 적정온도 유지 및 에너지 절감을 위해,보안상 출입이 금지되어서,수리 중이기 때문에,화재 안전을 위해 항상 닫혀 있어야 해서,a,a,a,True,실내 적정온도 유지 및 에너지 절감을 위해,실내 적정온도 유지 및 에너지 절감을 위해
+train_2742.jpg,train/train_2742.jpg,2025 스테이블코인 제도화 국회 세미나가 개최되는 날짜는 언제인가요?,2023년 5월 1일,2024년 12월 10일,2026년 1월 15일,2025년 8월 25일,d,d,d,True,2025년 8월 25일,2025년 8월 25일
+train_2751.jpg,train/train_2751.jpg,이 가게의 상호명은 무엇인가요?,RECORDE PIZZA,TORIKIZOKU,토리키조쿠,레코드 피자,b,b,b,True,TORIKIZOKU,TORIKIZOKU
+train_2811.jpg,train/train_2811.jpg,이 사진에 보이는 햄버거 이름은 무엇인가요?,슈비버거,빅맥버거,치즈버거,불고기버거,a,a,a,True,슈비버거,슈비버거
+train_2815.jpg,train/train_2815.jpg,검은색 병에 적힌 브랜드 이름은 무엇인가요?,Gucci,Calvin Klein,Dior,Chanel,b,b,b,True,Calvin Klein,Calvin Klein
+train_2825.jpg,train/train_2825.jpg,LG U+ wifi기기와 셋탑박스가 반드시 유지해야 하는 상태는 무엇인가요?,전원만 연결되어 있으면 된다,항시 전원과 인터넷선이 연결된 상태,인터넷선은 빼도 된다,전원은 꺼도 무방하다,b,b,b,True,항시 전원과 인터넷선이 연결된 상태,항시 전원과 인터넷선이 연결된 상태
+train_2830.jpg,train/train_2830.jpg,이 그래픽카드 박스에 적힌 메모리 용량은 얼마인가요?,4GB,16GB,8GB,6GB,c,c,c,True,8GB,8GB
+train_2857.jpg,train/train_2857.jpg,이 이미지를 촬영한 장소의 이름은 무엇인가요?,플래티넘 하이디라오 압구정,골드 하이디라오 홍대,실버 하이디라오 강남,골드 하이디라오 명동,b,b,b,True,골드 하이디라오 홍대,골드 하이디라오 홍대
+train_2861.jpg,train/train_2861.jpg,서울시정 안내 게시판에 소개된 2026 서울색의 이름은 무엇인가요?,그린포레스트,선샤인오렌지,모닝옐로우,미드나잇블루,c,c,c,True,모닝옐로우,모닝옐로우
+train_2872.jpg,train/train_2872.jpg,이 실험의 제목은 무엇인가요?,산화-환원 반응 : 요오드 적정,적정법 : 산-염기 적정,표준화 실험 : 중화 적정,산화-환원 적정 : 과망간산법,d,d,d,True,산화-환원 적정 : 과망간산법,산화-환원 적정 : 과망간산법
+train_2873.jpg,train/train_2873.jpg,사진 속 술 코너에서 'NISHINOSEKI'라는 제품은 어떤 종류의 술인가요?,독일 맥주,한국 전통 소주,프랑스 와인,일본식 사케,d,d,d,True,일본식 사케,일본식 사케
+train_2874.jpg,train/train_2874.jpg,메뉴판에 나와 있는 '프라페/블렌디드' 음료의 가격은 얼마인가요?,3.0~4.0,2.8~3.5,3.9~4.9,4.5~5.5,c,c,c,True,3.9~4.9,3.9~4.9
+train_2876.jpg,train/train_2876.jpg,와플 상자 안에 적힌 문구 중 크림에 대한 내용으로 옳은 것은 무엇인가요?,크림은 달콤하게만,크림은 생크림만 사용,크림은 빵과 함께,크림 하나에도 진심,d,d,d,True,크림 하나에도 진심,크림 하나에도 진심
+train_2878.jpg,train/train_2878.jpg,이 간판에 적힌 가게 이름은 무엇인가요?,삼계탕,닭갈비,한식당,백숙,a,a,a,True,삼계탕,삼계탕
+train_2890.jpg,train/train_2890.jpg,사진 속 지구본에 적힌 글자는 무엇인가요?,UNIVERSALITY,UNIVERSAL,UNIVERSITY,UNIVERSE,b,b,b,True,UNIVERSAL,UNIVERSAL
+train_2913.jpg,train/train_2913.jpg,응급환자가 발생했을 때 연락해야 하는 사내 방재센터 전화번호는 무엇인가요?,054-479-5119,119,1544-1234,02-345-6789,a,a,a,True,054-479-5119,054-479-5119
+train_2916.jpg,train/train_2916.jpg,이 장소에서 주차가 금지된 이유는 무엇인가요?,주차 공간이 부족해서,소방차 전용 구역이기 때문에,비상송수관 앞이기 때문에,인근 주민 요청으로,c,c,c,True,비상송수관 앞이기 때문에,비상송수관 앞이기 때문에
+train_2922.jpg,train/train_2922.jpg,3CE 드롭 글로우 젤의 현재 할인된 가격은 얼마인가요?,"18,000원","12,700원","10,000원","15,300원",b,b,b,True,"12,700원","12,700원"
+train_2933.jpg,train/train_2933.jpg,사진 속 간판에 적힌 Bon Bon Berry 제품의 가격은 얼마인가요?,650엔,"1,200엔","1,000엔",850엔,d,d,d,True,850엔,850엔
+train_2942.jpg,train/train_2942.jpg,이 버스가 운행하는 노선 번호는 무엇인가요?,홍성03,울산04,서광02,남구01,d,d,d,True,남구01,남구01
+train_2947.jpg,train/train_2947.jpg,이 간판에 적힌 상호명은 무엇인가요?,소리지움,아림장식,HYUNDAI,현대 L&C,b,b,b,True,아림장식,아림장식
+train_2949.jpg,train/train_2949.jpg,이 가게의 이름은 무엇인가요?,꽃게밥집 안마도,안마도 꽃게밥도둑,안마도 게밥집,꽃게밥 도둑나라,b,b,b,True,안마도 꽃게밥도둑,안마도 꽃게밥도둑
+train_2957.jpg,train/train_2957.jpg,이 뮤지컬 포스터에 적힌 뮤지컬 제목은 무엇인가요?,슬픈남자,노래하는남자,웃는남자,행복한남자,c,c,c,True,웃는남자,웃는남자
+train_2961.jpg,train/train_2961.jpg,이 건물에 적힌 병원 이름은 무엇인가요?,한강서울병원,갑을녹산병원,동래중앙병원,부산대학병원,b,b,b,True,갑을녹산병원,갑을녹산병원
+train_3051.jpg,train/train_3051.jpg,책 제목에 포함된 내용 중 이 책이 다루지 않는 분야는 무엇인가요?,금융,경제,프로그래밍,경영,c,c,c,True,프로그래밍,프로그래밍
+train_3052.jpg,train/train_3052.jpg,이 제품의 에너지 효율 등급은 무엇인가요?,1등급,5등급,7등급,3등급,d,d,d,True,3등급,3등급
+train_3053.jpg,train/train_3053.jpg,세 장의 카드 중에서 '포기하지 말라냥!'이라고 적혀 있는 카드는 어떤 동물이 그려져 있나요?,고양이,토끼,강아지,곰,d,a,a,False,곰,고양이
+train_3114.jpg,train/train_3114.jpg,이 건물에 입주한 의료기관 이름으로 옳은 것은 무엇인가요?,알앤 비성형외과,리앤웰성형외과 의원,이민을 치과,모두 정답이다,b,d,d,False,리앤웰성형외과 의원,모두 정답이다
+train_3118.jpg,train/train_3118.jpg,유심 교체 시 삼성페이 이용을 위해 필요한 조치는 무엇인가요?,교체 전 해당 기능 해제 필요,본인 인증 1회 필요,재등록 필수,결제 수단 재등록 필요,b,b,b,True,본인 인증 1회 필요,본인 인증 1회 필요
+train_3120.jpg,train/train_3120.jpg,산본척척마취통증의학과의원에서 제공하는 치료 방법이 아닌 것은 무엇인가요?,물리치료,항암치료,체외충격파,도수치료,b,b,b,True,항암치료,항암치료
+train_3126.jpg,train/train_3126.jpg,이 비석에 적힌 글귀는 무엇을 기념하기 위한 것인가요?,자각사 6월민주항쟁 기념비,자각사 5.18민주화운동 기념비,자각사 독립운동 기념비,자각사 평화의 날 기념비,a,a,a,True,자각사 6월민주항쟁 기념비,자각사 6월민주항쟁 기념비
+train_3136.jpg,train/train_3136.jpg,현재 경기에서 두산 베어스 최종호 선수의 등번호는 무엇인가요?,31,59,63,10,b,b,b,True,59,59
+train_3143.jpg,train/train_3143.jpg,사진 속 가게 간판에 적힌 이름 중 떡과 관련된 가게 이름은 무엇인가요?,원조반찬,할인마트,인동반찬,이조떡집,d,d,d,True,이조떡집,이조떡집
+train_3148.jpg,train/train_3148.jpg,Busan Cloud Day 2023 행사는 어느 날짜에 개최되나요?,2023년 7월 5일,2023년 7월 15일,2023년 6월 5일,2023년 8월 5일,a,a,a,True,2023년 7월 5일,2023년 7월 5일
+train_3150.jpg,train/train_3150.jpg,이미지에 보이는 편의점의 이름은 무엇인가요?,FamilyMart,7-Eleven,GS25,CU,a,a,a,True,FamilyMart,FamilyMart
+train_3163.jpg,train/train_3163.jpg,이 가게의 전문 메뉴는 무엇인가요?,해물탕,삼겹살 구이,치킨 바베큐,양갈비 숯불구이,d,d,d,True,양갈비 숯불구이,양갈비 숯불구이
+train_3171.jpg,train/train_3171.jpg,다음 중 '솔의눈' 음료의 용량과 가격은 무엇인가요?,"540ML, 2,500원","600ML, 2,400원","500ML, 2,200원","500ML, 2,000원",d,c,c,False,"500ML, 2,000원","500ML, 2,200원"
+train_3181.jpg,train/train_3181.jpg,이 가게에서 판매하는 음식 메뉴가 아닌 것은 무엇인가요?,피자,대창소막창,닭갈비,소곱창구이,a,c,c,False,피자,닭갈비
+train_3182.jpg,train/train_3182.jpg,이미지 속에 보이는 햄버거 제품의 이름은 무엇인가요?,블랙페퍼 더블버거,화이트치즈 버거,스파이시 불고기 버거,베이컨 치즈 버거,a,a,a,True,블랙페퍼 더블버거,블랙페퍼 더블버거
+train_3184.jpg,train/train_3184.jpg,이 사진 속 주유소에서 휘발유 판매 가격은 얼마인가요?,1800,1852,1859,1886,c,c,c,True,1859,1859
+train_3188.jpg,train/train_3188.jpg,모노닥에 대해 설명한 내용 중 옳은 것은 무엇인가요?,모노닥은 육지에서 산다.,모노닥은 바다와 강이 만나는 기수 지역에서 산다.,모노닥은 해양 심층에서만 산다.,모노닥은 민물에서만 산다.,b,b,b,True,모노닥은 바다와 강이 만나는 기수 지역에서 산다.,모노닥은 바다와 강이 만나는 기수 지역에서 산다.
+train_3198.jpg,train/train_3198.jpg,이미지 속 검은 판에 쓰여 있는 문구는 무엇인가요?,행복한 하루 되세요!,사랑해요!,응 너는 멋쟁이도 많아야!,생일 축하합니다!,c,c,c,True,응 너는 멋쟁이도 많아야!,응 너는 멋쟁이도 많아야!
+train_3211.jpg,train/train_3211.jpg,이 건물 2층에 위치한 '작심스터디카페' 전화번호는 무엇인가요?,010-8845-5925,010-1234-5678,010-8845-5935,010-8255-5080,c,c,c,True,010-8845-5935,010-8845-5935
+train_3228.jpg,train/train_3228.jpg,포스터에 소개된 '추억의 수박화채 마빙'의 가격은 얼마인가요?,M 3.7 L 4.6,M 3.7 L 4.4,M 3.5 L 4.4,M 3.5 L 4.6,c,c,c,True,M 3.5 L 4.4,M 3.5 L 4.4
+train_3256.jpg,train/train_3256.jpg,딸기 와플콘 아이스크림을 이용할 수 있는 횟수는 몇 회인가요?,1회,2회,3회,무제한,a,a,a,True,1회,1회
+train_3259.jpg,train/train_3259.jpg,이 도로 표지판에서 '하남산단4번로' 방향으로 가려면 어느 쪽으로 가야 하나요?,오른쪽,직진,왼쪽,유턴,a,a,a,True,오른쪽,오른쪽
+train_3262.jpg,train/train_3262.jpg,사진 속 아이스크림 포장지에 적힌 맛은 무엇인가요?,바나나바,망고바,초코바,딸기바,d,d,d,True,딸기바,딸기바
+train_3263.jpg,train/train_3263.jpg,이 사진에 보이는 소화전 송수구의 압력 범위는 무엇인가요?,0.5 ~ 1.0 MPa,1.0 ~ 1.5 MPa,0.7 ~ 1.2 MPa,0.3 ~ 0.8 MPa,c,c,c,True,0.7 ~ 1.2 MPa,0.7 ~ 1.2 MPa
+train_3265.jpg,train/train_3265.jpg,이 건물의 이름은 무엇인가요?,호반빌리지,호반스위트타워,호반아파트,호반스위트빌,d,d,d,True,호반스위트빌,호반스위트빌
+train_3284.jpg,train/train_3284.jpg,이 영화 포스터에 적힌 개봉일은 언제인가요?,2024년 7월 15일,2026년 1월 1일,2026년 5월 20일,2025년 12월 25일,c,c,c,True,2026년 5월 20일,2026년 5월 20일
+train_3290.jpg,train/train_3290.jpg,간판에 적힌 상호명은 무엇인가요?,DON'S MARKET,LIQUOR STORE,MARKET LIQUOR,BEER-WINE SHOP,a,a,a,True,DON'S MARKET,DON'S MARKET
+train_3292.jpg,train/train_3292.jpg,"이 건물 1층 공간을 임대하고자 할 때, 연락해야 할 전화번호는 무엇인가요?",010-9876-5432,02-345-6789,010-8597-4495,010-1234-5678,c,c,c,True,010-8597-4495,010-8597-4495
+train_3310.jpg,train/train_3310.jpg,"다음 중 '모든 사람들은 실수를 해, 그래서 연필 뒤에 지우개가 달려있는 거야'라는 문구가 적힌 문장은 무엇인가요?","If you love someone, you must have faith that he will do the right thing","Everyone makes mistakes, that's why they put erasers in the backs of pencils","If you find that you're not, I hope you have the strength to start all over again","No te arrepientas de nada, porque en un momento era exactamente lo que quer?as",b,b,b,True,"Everyone makes mistakes, that's why they put erasers in the backs of pencils","Everyone makes mistakes, that's why they put erasers in the backs of pencils"
+train_3319.jpg,train/train_3319.jpg,이 가게의 이름은 무엇인가요?,태평소국밥,태평소김밥,태평소고기,태평소국수,a,a,a,True,태평소국밥,태평소국밥
+train_3331.jpg,train/train_3331.jpg,"식당 출구 안내문에 따르면, 식당 출구를 나가려면 어떻게 해야 하나요?",계단으로 바로 내려간다,계단으로 이동 후 19층 엘리베이터를 이용한다,직접 엘리베이터를 이용한다,19층까지 뛰어 올라간다,b,b,b,True,계단으로 이동 후 19층 엘리베이터를 이용한다,계단으로 이동 후 19층 엘리베이터를 이용한다
+train_3336.jpg,train/train_3336.jpg,이 사진에 보이는 KB국민은행 안내 표지판에 적힌 약수시장로까지의 거리는 얼마인가요?,2.5km,1.2km,0.8km,3km,b,b,b,True,1.2km,1.2km
+train_3346.jpg,train/train_3346.jpg,이 문서에 명시된 '금지 표지'에 해당하지 않는 내용은 무엇인가요?,흡연금지,화기금지,조작금지,출입금지,a,d,d,False,흡연금지,출입금지
+train_3348.jpg,train/train_3348.jpg,이 건물의 이름은 무엇인가요?,신안인스빌 라베라 THE CITY,주차단속지역,온천서로 6,대전 유성 신안인스빌,a,a,a,True,신안인스빌 라베라 THE CITY,신안인스빌 라베라 THE CITY
+train_3357.jpg,train/train_3357.jpg,이 영화 티켓에서 상영관 번호는 무엇인가요?,2관,3관,1관,6관,d,a,a,False,6관,2관
+train_3360.jpg,train/train_3360.jpg,이 이미지에 보이는 작은 부적들의 가격은 각각 얼마인가요?,500원과 1000원,300원과 700원,1500원과 2500원,1000원과 2000원,a,a,a,True,500원과 1000원,500원과 1000원
+train_3377.jpg,train/train_3377.jpg,이곳에서 '진입금지' 표지판에 적힌 문구는 무엇인가요?,사람만 출입 가능,차량 출입 허용,차량 내려오는 곳,차량 올라가는 곳,c,c,c,True,차량 내려오는 곳,차량 내려오는 곳
+train_3390.jpg,train/train_3390.jpg,사진 속 주황색 간판에 적힌 가게 이름은 무엇인가요?,그봉민 김밥소,최상위 영어 학원,맛드락 김밥나라,뮤엠 영어,c,c,c,True,맛드락 김밥나라,맛드락 김밥나라
+train_3397.jpg,train/train_3397.jpg,이 가게 간판에 적혀 있지 않은 것은 무엇인가요?,밧데리,타이어,에어콘,세차,d,d,d,True,세차,세차
+train_3415.jpg,train/train_3415.jpg,네이버 영수증 리뷰 이벤트에서 '사진 첨부'에 대한 설명으로 맞는 것은 무엇인가요?,사진 첨부를 하지 않아도 된다,사진 첨부 후 등록하기 필수,사진 첨부는 리뷰 작성 전에만 가능하다,사진 첨부는 선택 사항이다,b,b,b,True,사진 첨부 후 등록하기 필수,사진 첨부 후 등록하기 필수
+train_3428.jpg,train/train_3428.jpg,이 배송 라벨에 적힌 발송지 주소는 어디인가요?,"902 EAST 59TH STREET, LOS ANGELES CA 90001","123 MAIN STREET, NEW YORK NY 10001","500 BROADWAY, SAN FRANCISCO CA 94133","750 PARK AVENUE, CHICAGO IL 60611",a,a,a,True,"902 EAST 59TH STREET, LOS ANGELES CA 90001","902 EAST 59TH STREET, LOS ANGELES CA 90001"
+train_3434.jpg,train/train_3434.jpg,"전기차 충전 가이드에 따르면, 충전기를 사용할 때 어떤 행동이 금지되어 있나요?",80% 초과 충전 자제,커넥터를 항상 원위치,충전기 충격 금지,젖은 손으로 충전기 사용은 금지,a,d,d,False,80% 초과 충전 자제,젖은 손으로 충전기 사용은 금지
+train_3439.jpg,train/train_3439.jpg,이 껌 제품의 브랜드명은 무엇인가요?,F 24 g,자일리톨,XYLITOL,LOTTE,c,c,c,True,XYLITOL,XYLITOL
+train_3441.jpg,train/train_3441.jpg,이미지 속 보드카 브랜드 이름은 무엇인가요?,CALINA,KAHLUA,MIDORI,ABSOLUT VODKA,d,d,d,True,ABSOLUT VODKA,ABSOLUT VODKA
+train_3464.jpg,train/train_3464.jpg,이 입장권에 적힌 장소 이름은 무엇인가요?,うみたまご,湯布院,かまど地獄,別府?泉,c,c,c,True,かまど地獄,かまど地獄
+train_3474.jpg,train/train_3474.jpg,이미지에 보이는 '베트남 쌀국수'의 가격은 얼마인가요?,"7,500원","3,000원","5,000원","6,500원",c,c,c,True,"5,000원","5,000원"
+train_3478.jpg,train/train_3478.jpg,사진에 보이는 치과 이름은 무엇인가요?,찬부인과,유디씨 치과,용학원,열린치과,d,d,d,True,열린치과,열린치과
+train_3484.jpg,train/train_3484.jpg,이 제품의 단백질 함량은 얼마인가요?,12g,9g,20g,15g,a,a,a,True,12g,12g
+train_3525.jpg,train/train_3525.jpg,이미지 속 제품 광고에서 '대맥약엽(大?若葉)' 주스의 주요 성분으로 강조된 것은 무엇인가요?,100% 청색 채소즙,44가지 한방 약재 혼합,44가지 재료 혼합,100% 야채즙,a,a,a,True,100% 청색 채소즙,100% 청색 채소즙
+train_3534.jpg,train/train_3534.jpg,FEARX CAFE의 영업시간은 언제부터 언제까지인가요?,09:00부터 18:00까지,11:00부터 19:00까지,10:00부터 21:00까지,12:00부터 20:00까지,b,b,b,True,11:00부터 19:00까지,11:00부터 19:00까지
+train_3560.jpg,train/train_3560.jpg,이 소화기 표지에 적힌 문구 중 다음 중 올바른 것은 무엇인가요?,소화기 교체일자,소화기 점검일자,소화기 보관장소,소화기 사용방법,d,b,b,False,소화기 사용방법,소화기 점검일자
+train_3567.jpg,train/train_3567.jpg,카페 온화에서 오늘의 추천 메뉴는 무엇인가요?,딸기 케이크,초코 케이크,바닐라 아이스크림,카라멜 마끼아또,a,a,a,True,딸기 케이크,딸기 케이크
+train_3569.jpg,train/train_3569.jpg,이 사진 속 소주병 중에서 '좋은데이' 브랜드가 아닌 것은 무엇인가요?,좋은데이 청포도,참이슬,좋은데이,좋은데이 복숭아,b,b,b,True,참이슬,참이슬
+train_3575.jpg,train/train_3575.jpg,이 승차권은 어디에서 어디까지 가는 티켓인가요?,삿포로에서 도쿄까지,도쿄에서 삿포로까지,삿포로에서 신치토세 공항까지,신치토세 공항에서 삿포로까지,c,c,c,True,삿포로에서 신치토세 공항까지,삿포로에서 신치토세 공항까지
+train_3587.jpg,train/train_3587.jpg,이 드론 불빛으로 표현된 문구에서 강조된 단어는 무엇인가요?,예산,시민은,예산으로,머리,b,a,a,False,시민은,예산
+train_3606.jpg,train/train_3606.jpg,이미지에서 AI 에이전트(Agent)가 실행 환경과 상호작용할 때 사용하는 실행 환경에 포함되지 않은 것은 무엇인가요?,DB,File System,웹 브라우저,API,c,c,c,True,웹 브라우저,웹 브라우저
+train_3608.jpg,train/train_3608.jpg,사진 속 강의자료에서 다루는 주제는 무엇인가요?,생물학적 세포 분석,기계공학의 기본 원리,폴리머의 입체구조 분석,금속의 전기적 특성,c,c,c,True,폴리머의 입체구조 분석,폴리머의 입체구조 분석
+train_3623.jpg,train/train_3623.jpg,이 이미지에 나온 'OVEN CARBONARA' 크림 스파게티의 특징으로 맞는 것은 무엇인가요?,저칼로리 다이어트 식품,오븐에서 더 잘고 깊은 크림의 맛,매운맛이 강한 소스 포함,채식 전용 메뉴,b,b,b,True,오븐에서 더 잘고 깊은 크림의 맛,오븐에서 더 잘고 깊은 크림의 맛
+train_3634.jpg,train/train_3634.jpg,계약 단계별 전세사기 예방 체크리스트에서 '계약서 작성' 단계에 포함되지 않은 항목은 무엇인가요?,집배달 서비스 신청,집주인과 대면 작성,대리인 계약 시 위임장,등기부등본 확인,a,a,a,True,집배달 서비스 신청,집배달 서비스 신청
+train_3639.jpg,train/train_3639.jpg,이 벽화에 쓰인 문자는 무엇인가요?,히에로글리프(상형문자),한글,한자,라틴 문자,a,a,a,True,히에로글리프(상형문자),히에로글리프(상형문자)
+train_3643.jpg,train/train_3643.jpg,이 이미지에서 보이는 상호명은 무엇인가요?,조앤조,ESC,다이소,ON세라,c,c,c,True,다이소,다이소
+train_3675.jpg,train/train_3675.jpg,이 상품의 가격은 얼마인가요?,"\1,000","\1,500",\500,"\2,000",a,a,a,True,"\1,000","\1,000"
+train_3676.jpg,train/train_3676.jpg,사진 속 가격표에 따르면 '불닭볶음면' 컵라면의 가격은 얼마인가요?,?1.09,?1.89,?1.30,?1.19,b,b,b,True,?1.89,?1.89
+train_3679.jpg,train/train_3679.jpg,이 역의 이름은 무엇인가요?,Shizuoka,Numazu,Mishima,Katahama,b,b,b,True,Numazu,Numazu
+train_3701.jpg,train/train_3701.jpg,이 이미지에 보이는 그래픽 카드의 모델명은 무엇인가요?,Radeon RX 6800,GeForce RTX 3060,GeForce GTX 1660,GeForce RTX 3090,b,b,b,True,GeForce RTX 3060,GeForce RTX 3060
+train_3716.jpg,train/train_3716.jpg,이 이미지 속 음식 중에서 '유기농 통밀모카빵'에 표시된 원재료 함량 중 가장 높은 것은 무엇인가요?,가당우유 9.96%,우유 2.8%,통밀 12.45%,통밀 7.0%,c,c,c,True,통밀 12.45%,통밀 12.45%
+train_3730.jpg,train/train_3730.jpg,쿠키에 써져 있는 이름 중 '송재'가 적힌 쿠키는 어느 박스에 있나요?,모든 박스에 있음,아래 박스,오른쪽 위 박스,왼쪽 위 박스,d,d,d,True,왼쪽 위 박스,왼쪽 위 박스
+train_3738.jpg,train/train_3738.jpg,사진에 보이는 상점 간판 중 'QIAODAN' 옆에 있는 다른 상점의 이름은 무엇인가요?,LI-NING,NIKE,ADIDAS,PUMA,a,a,a,True,LI-NING,LI-NING
+train_3745.jpg,train/train_3745.jpg,이 행사 참가자 명찰에 적힌 이름 중 옳지 않은 것은?,이수민,박수빈,서울시립대,최진영,a,a,a,True,이수민,이수민
+train_3748.jpg,train/train_3748.jpg,다음 중 '자기소개서 심화 분석' 취업특강이 열리는 날짜는 언제인가요?,8월 25일(화),8월 20일(일),8월 15일(월),8월 30일(수),a,a,a,True,8월 25일(화),8월 25일(화)
+train_3752.jpg,train/train_3752.jpg,이 이미지에서 SSAFY 16기 입학을 축하하는 문구 아래에 적힌 문구는 무엇인가요?,SSAFY와 함께하는 미래 비전,SSAFY와 함께하는 행복한 시간,SSAFY와 함께하는 성공 스토리,SSAFY와 함께 피어나는 새로운 여정,d,d,d,True,SSAFY와 함께 피어나는 새로운 여정,SSAFY와 함께 피어나는 새로운 여정
+train_3760.jpg,train/train_3760.jpg,이미지에 나온 '마그비 액티브' 제품이 개선하는 증상으로 옳지 않은 것은 무엇인가요?,어깨·목 결림,소화불량,운동 후 근육통,"근육경련, 눈떨림",b,b,b,True,소화불량,소화불량
+train_3768.jpg,train/train_3768.jpg,이 건물의 2층에 있는 병원의 이름은 무엇인가요?,박윤혁 내과,타임골드,박윤혁치과 의원,메가커피,c,c,c,True,박윤혁치과 의원,박윤혁치과 의원
+train_3793.jpg,train/train_3793.jpg,왼쪽 포스터에 적힌 문구 중 옳은 것은 무엇인가요?,프로님 말씀을 잘듣자,프로님 말씀을 따르자,프로님 말씀을 잊지말자,프로님 말씀이 중요하다,a,a,a,True,프로님 말씀을 잘듣자,프로님 말씀을 잘듣자
+train_3799.jpg,train/train_3799.jpg,이 영화 예매권에 적힌 영화 제목은 무엇인가요?,스파이더맨: 브랜드 뉴 데이,배트맨: 다크 나이트,아이언맨: 퍼스트 클래스,어벤져스: 엔드게임,a,a,a,True,스파이더맨: 브랜드 뉴 데이,스파이더맨: 브랜드 뉴 데이
+train_3802.jpg,train/train_3802.jpg,이 표지판에 적힌 '소방용수'는 몇 호인가요?,제214호,제421호,제241호,제124호,a,a,a,True,제214호,제214호
+train_3808.jpg,train/train_3808.jpg,전자식 셔터 방화설비 2단 연동제어기에서 '염감지기(방제실)'가 동작할 때 어떤 현상이 나타나나요?,전기 공급이 차단된다.,화재경보음이 울리거나 경보등이 점등된다.,자동으로 소방호스가 작동된다.,경보가 해제되고 시스템이 초기화된다.,b,b,b,True,화재경보음이 울리거나 경보등이 점등된다.,화재경보음이 울리거나 경보등이 점등된다.
+train_3809.jpg,train/train_3809.jpg,이 식당 간판에 적힌 '호박회수산물포차'에서 제공하지 않는 메뉴는 무엇인가요?,치킨볶음탕,활어회,왕새우소금구이,굴찜 무한리필,a,a,a,True,치킨볶음탕,치킨볶음탕
+train_3813.jpg,train/train_3813.jpg,왼쪽 포스터에 적힌 문구 중 올바른 내용은 무엇인가요?,화재에는 대피 먼저 안전에는 소화 먼저,화재에는 대비 먼저 안전에는 대피 먼저,화재에는 대피 먼저 안전에는 대비 먼저,화재에는 소화 먼저 안전에는 대피 먼저,c,b,b,False,화재에는 대피 먼저 안전에는 대비 먼저,화재에는 대비 먼저 안전에는 대피 먼저
+train_3817.jpg,train/train_3817.jpg,[활용방안] 자기 이해와 분석 표에서 예술형 직업유형의 성격특징은 무엇인가요?,"자연 및 사회현상의 탐구, 이해, 해석 및 뜻풀이","경험에 대한 개방적 성격, 감성적 풍부, 자유로움, 독창성, 개성적","다른 사람을 돕는, 가르치는, 봉사하는, 돌보는","현실적, 신중함, 순종적, 성실, 근면, 규칙, 절제",b,b,b,True,"경험에 대한 개방적 성격, 감성적 풍부, 자유로움, 독창성, 개성적","경험에 대한 개방적 성격, 감성적 풍부, 자유로움, 독창성, 개성적"
+train_3826.jpg,train/train_3826.jpg,8월 18일(화) 중식 메뉴에 포함되지 않은 음식은 무엇인가요?,비빔만두,김치 콩나물국,그린 샐러드,된장찌개,d,d,d,True,된장찌개,된장찌개
+train_3836.jpg,train/train_3836.jpg,이 조각상의 이름은 무엇인가요?,도쿄타워,스카이트리,백파오인남,아사쿠사 신사,c,c,c,True,백파오인남,백파오인남
+train_3857.jpg,train/train_3857.jpg,이 태양광 발전 현황판에 표시된 '현재발전량'은 얼마입니까?,69.7 천원,55.0 Ton,0.0 kW,124.7 MWh,c,c,c,True,0.0 kW,0.0 kW
+train_3869.jpg,train/train_3869.jpg,롯데 자이언츠 경기 중단 사유는 무엇인가요?,선수 부상으로 인한 경기 중단,조명 고장으로 인한 경기 중단,콘서트 행사로 인한 불꽃 연기,우천으로 인한 경기 중단,c,c,c,True,콘서트 행사로 인한 불꽃 연기,콘서트 행사로 인한 불꽃 연기
+train_3877.jpg,train/train_3877.jpg,이 카페의 이름은 무엇인가요?,EDIYA COFFEE,HOLLYS COFFEE,A TWOSOME PLACE,STARBUCKS,c,c,c,True,A TWOSOME PLACE,A TWOSOME PLACE
+train_3894.jpg,train/train_3894.jpg,이 한의원 간판에 적힌 전화번호는 무엇인가요?,233-2700,233-2900,233-2800,233-2801,c,c,c,True,233-2800,233-2800
+train_3899.jpg,train/train_3899.jpg,사진에 보이는 파란색과 흰색 포장의 과자 이름은 무엇인가요?,크라운 산도,오리온 초코파이,크라운 샌도,롯데 샌드,a,c,c,False,크라운 산도,크라운 샌도
+train_3919.jpg,train/train_3919.jpg,이곳은 어느 구를 나타내는 표지판인가요?,마포구,송파구,강남구,서초구,c,c,c,True,강남구,강남구
+train_3920.jpg,train/train_3920.jpg,이 건물 벽에 붙어 있는 CCTV 설치 안내문에 적힌 촬영 장소가 아닌 곳은 어디인가요?,출입구,주차장,엘리베이터 내부,승강기 내,c,b,b,False,엘리베이터 내부,주차장
+train_3928.jpg,train/train_3928.jpg,이 건물 앞에 붙어 있는 안내문에 따르면 무엇이 절대 금지되어 있나요?,흡연,음주,쓰레기 투기,주차,a,a,a,True,흡연,흡연
+train_3934.jpg,train/train_3934.jpg,사진 속에서 보이는 '홈런볼' 과자의 맛은 무엇인가요?,초코,바닐라,딸기,카라멜,a,a,a,True,초코,초코
+train_3941.jpg,train/train_3941.jpg,"화면에 적힌 내용 중, ① KPI에 해당하는 질문은 무엇인가요?",CHANGE UP,"나는 OO 직무를 지원하는 취업 준비생인데, OO 경험을 OOO KPI와 연결하려고 해. 이때 KPI에 기반하여 나올 수 있는 결과물을 수치화와 함께 추천해줘.","내가 OO 경험이 있어. OO 직무를 지원하려고 하는데, 이 경험으로 OO 직무에 지원하기에 객관적으로 가장 좋은 KPI를 추천해줘.",출석 코드: jekfs102,c,c,c,True,"내가 OO 경험이 있어. OO 직무를 지원하려고 하는데, 이 경험으로 OO 직무에 지원하기에 객관적으로 가장 좋은 KPI를 추천해줘.","내가 OO 경험이 있어. OO 직무를 지원하려고 하는데, 이 경험으로 OO 직무에 지원하기에 객관적으로 가장 좋은 KPI를 추천해줘."
+train_3945.jpg,train/train_3945.jpg,이 건물 입구에 적힌 관리실 위치는 어디인가요?,관리실은 1층 있습니다,관리실은 5층 있습니다,관리실은 3층 있습니다,관리실은 지하 1층 있습니다,b,a,a,False,관리실은 5층 있습니다,관리실은 1층 있습니다
+train_3946.jpg,train/train_3946.jpg,이 도로 표지판에 따르면 인천공항으로 가려면 어떤 도로 번호를 따라가야 합니까?,99,77,110,120,c,c,c,True,110,110
+train_3955.jpg,train/train_3955.jpg,건물 외벽에 적힌 '아름다운 화이트 치과'의 야간 진료 가능한 요일은 무엇인가요?,월 목,화 금,수 토,일,a,a,a,True,월 목,월 목
+train_3961.jpg,train/train_3961.jpg,이 건물의 간판에 적힌 호텔 이름은 무엇인가요?,프리티 호텔,프리마 호텔,프리미어 호텔,프리즌 호텔,c,c,c,True,프리미어 호텔,프리미어 호텔
+train_3962.jpg,train/train_3962.jpg,사진에 보이는 큰 현수막에 적힌 문구 중 올바른 것은 무엇인가요?,수퍼스타를 키우는 곳 서울대학교,수퍼스타를 키우는 곳 고려대학교,수퍼스타를 키우는 곳 연세대학교,수퍼스타를 키우는 곳 전주대학교,d,d,d,True,수퍼스타를 키우는 곳 전주대학교,수퍼스타를 키우는 곳 전주대학교
+train_3964.jpg,train/train_3964.jpg,레이즈 클래식 감자칩 한 봉지의 무게는 얼마인가요?,184g,320g,150g,67g,a,a,a,True,184g,184g
+train_3967.jpg,train/train_3967.jpg,경사면 주차 시 경고문에 따르면 이 지역에 설치된 장치가 아닌 것은 무엇인가요?,고임목,자동 주차 요원 배치,조향장치(핸들) 가장자리 돌려놓기 구역,주차브레이크 잠금 장치,b,b,b,True,자동 주차 요원 배치,자동 주차 요원 배치
+train_3972.jpg,train/train_3972.jpg,이 가게에서 제공하는 서비스는 무엇인가요?,음식 배달,구두수선 및 열쇠 제작,자동차 세차,컴퓨터 수리,b,b,b,True,구두수선 및 열쇠 제작,구두수선 및 열쇠 제작
+train_3976.jpg,train/train_3976.jpg,이 과자의 이름은 무엇인가요?,홈런볼,초코파이,마가렛트,오레오,c,c,c,True,마가렛트,마가렛트
+train_3986.jpg,train/train_3986.jpg,이 이미지에 있는 상가 임대 안내에서 1층의 임대 면적은 얼마인가요?,160㎡,304㎡,200㎡,158㎡ + 20㎡,d,d,d,True,158㎡ + 20㎡,158㎡ + 20㎡
+train_4002.jpg,train/train_4002.jpg,'운명적인 16116반' 포스터에 적힌 규칙 중 '질문 적극적으로 하기'는 몇 번째 규칙인가요?,5번째,7번째,9번째,3번째,b,b,b,True,7번째,7번째
+train_4004.jpg,train/train_4004.jpg,이 장소의 입구에 크게 적힌 글자는 무엇인가요?,JAWS,AMITY,OCEAN,SHARK,a,a,a,True,JAWS,JAWS
+train_4014.jpg,train/train_4014.jpg,이 가게의 전화번호는 무엇인가요?,1111-2222,1234-5678,6648-8929,9876-5432,c,c,c,True,6648-8929,6648-8929
+train_4020.jpg,train/train_4020.jpg,사진 속 현수막에 적힌 문구는 무엇인가요?,입학을 환영합니다! 메가캠퍼스 in 강남,졸업을 축하합니다! 메가캠퍼스 in 강남,졸업을 축하합니다! 메가캠퍼스 in 홍대,입학을 환영합니다! 메가캠퍼스 in 홍대,d,d,d,True,입학을 환영합니다! 메가캠퍼스 in 홍대,입학을 환영합니다! 메가캠퍼스 in 홍대
+train_4043.jpg,train/train_4043.jpg,'후라이드 참 잘하는 집'에서 후라이드 방문포장 가격은 얼마인가요?,"8,000원","15,000원","12,000원","10,000원",c,c,c,True,"12,000원","12,000원"
+train_4048.jpg,train/train_4048.jpg,이 사진은 어느 공항의 출입국 심사대인지 텍스트를 보고 알 수 있는 것은 무엇인가요?,나리타 공항,김포공항,인천국제공항,이스탄불 공항,d,d,d,True,이스탄불 공항,이스탄불 공항
+train_4067.jpg,train/train_4067.jpg,이 사진에 있는 안내판에 적힌 다리 이름은 무엇인가요?,낙동강철교,금강철교,대동강철교,한강철교,c,c,c,True,대동강철교,대동강철교
+train_4070.jpg,train/train_4070.jpg,"이 이미지에 보이는 LCK 경기 중, KT 팀의 선수 이름이 아닌 것은 무엇인가요?",BDD,CUZZ,FAKER,KIN,c,c,c,True,FAKER,FAKER
+train_4071.jpg,train/train_4071.jpg,엘포트몰에 방문한 손님에게 환영 인사를 하는 문구는 무엇인가요?,엘포트몰에 방문을 환영합니다,엘포트몰에 오신 것을 환영합니다,엘포트몰에 방문해 주셔서 감사합니다,엘포트몰에 감사합니다,c,c,c,True,엘포트몰에 방문해 주셔서 감사합니다,엘포트몰에 방문해 주셔서 감사합니다
+train_4095.jpg,train/train_4095.jpg,이 건물 1층에 있는 식당 이름은 무엇인가요?,Little Asia,해안 노래주점,서강 김밥,김밥천국,d,d,d,True,김밥천국,김밥천국
+train_4127.jpg,train/train_4127.jpg,이 건물에 있는 병원 이름은 무엇인가요?,한길산부인과,에버마리 산부인과,소아과 산후조리원,삼일로 산부인과,b,b,b,True,에버마리 산부인과,에버마리 산부인과
+train_4133.jpg,train/train_4133.jpg,이미지에 보이는 상가 중에서 '헤어띠'를 판매하는 곳의 상호명은 무엇인가요?,태영 공인중개사 사무소,으뜸 이매공인중개사,양리윤 헤어띠,아름 공인중개사무소,c,c,c,True,양리윤 헤어띠,양리윤 헤어띠
+train_4147.jpg,train/train_4147.jpg,"삼성역 확장 공사로 인해 임시 출입구로 이용하라는 안내문에 따르면, 기존 출입구 중 어떤 번호를 사용하는 사람들은 임시 출입구 5번을 이용해야 하나요?","기존 출입구 3번, 4번","기존 출입구 7번, 8번","기존 출입구 1번, 2번","기존 출입구 5번, 6번",d,d,d,True,"기존 출입구 5번, 6번","기존 출입구 5번, 6번"
+train_4151.jpg,train/train_4151.jpg,사진 속 건물에 적힌 글씨 중 '까르띠엠 7.0'과 함께 쓰인 단어는 무엇인가요?,아이파크,롯데,삼성,현대,d,d,d,True,현대,현대
+train_4167.jpg,train/train_4167.jpg,사진 속 고투명 특수비닐 중형(2m x 2.2m)의 가격은 얼마인가요?,"\2,000","\5,000","\3,000","\4,000",c,c,c,True,"\3,000","\3,000"
+train_4177.jpg,train/train_4177.jpg,이 가게에서 판매하는 '히레 소주'의 가격은 얼마인가요?,"7,500원","10,000원","13,000원","4,500원",a,a,a,True,"7,500원","7,500원"
+train_4184.jpg,train/train_4184.jpg,이 영수증에서 '황제소갈비살 6'의 가격은 얼마인가요?,"48,000원","56,900원","1,000원","6,900원",a,a,a,True,"48,000원","48,000원"
+train_4218.jpg,train/train_4218.jpg,"이 가게 유리문에 붙어 있는 CCTV 설치 안내문에 따르면, CCTV 촬영 시간은 언제인가요?",오후 6시부터 오전 9시까지,오전 9시부터 오후 6시까지,24시간 연속 촬영,촬영 시간 없음,c,c,c,True,24시간 연속 촬영,24시간 연속 촬영
+train_4229.jpg,train/train_4229.jpg,이 건물 1층에 있는 편의점의 이름은 무엇인가요?,GS25,CU,7-Eleven,Ministop,b,b,b,True,CU,CU
+train_4234.jpg,train/train_4234.jpg,이 사진에 보이는 역 이름은 무엇인가요?,광주역,대전역,부산역,서울역,c,c,c,True,부산역,부산역
+train_4260.jpg,train/train_4260.jpg,빨간색 간판에 적힌 뼈해장국의 가격은 얼마인가요?,"13,000원","8,000원","10,000원","9,000원",d,d,d,True,"9,000원","9,000원"
+train_4287.jpg,train/train_4287.jpg,이 사진에 보이는 꽃 모양 장식의 얼굴 표정은 무엇인가요?,행복한 얼굴,슬픈 얼굴,무표정,화난 얼굴,a,a,a,True,행복한 얼굴,행복한 얼굴
+train_4290.jpg,train/train_4290.jpg,"'SSAFY SW Certificate'에 따르면, 교육 기간은 언제부터 언제까지인가요?",2025.07.08 - 2026.06.30,2024.01.01 - 2024.12.31,2023.03.01 - 2024.02.28,2026.07.01 - 2027.06.30,a,a,a,True,2025.07.08 - 2026.06.30,2025.07.08 - 2026.06.30
+train_4309.jpg,train/train_4309.jpg,왼쪽 가게의 간판에 적힌 상호명은 무엇인가요?,HANZO SUSHI,KATSU HOUSE,HANZO KATSU,HANZO CAFE,c,c,c,True,HANZO KATSU,HANZO KATSU
+train_4320.jpg,train/train_4320.jpg,계단에 적혀 있는 문구 중 '심장 박동이 살아있어요!'라는 문구가 적힌 계단의 칼로리 소모량은 얼마인가요?,16.6 kcal,15.8 kcal,16.2 kcal,16.4 kcal,c,c,c,True,16.2 kcal,16.2 kcal
+train_4331.jpg,train/train_4331.jpg,건물 외벽의 노란색 간판에 적힌 내용으로 알맞은 것은 무엇인가요?,별PC 바둑이·포커 포커 맞고 슬롯,별PC 홀덤 맞고 슬롯 바둑이·포커,별PC 바둑이·포커 홀덤 맞고 슬롯,별PC 슬롯 맞고 홀덤 바둑이·포커,c,c,c,True,별PC 바둑이·포커 홀덤 맞고 슬롯,별PC 바둑이·포커 홀덤 맞고 슬롯
+train_4347.jpg,train/train_4347.jpg,이 사진에 보이는 간판 중 '초원 삼겹살' 간판의 연락처 전화번호는 무엇인가요?,287가 2425,472-7020,051-1000,051-0001,b,b,b,True,472-7020,472-7020
+train_4358.jpg,train/train_4358.jpg,사진 속 음식의 이름과 가격은 무엇인가요?,"콩국수 10,000원","비빔밥 8,000원","김치찌개 7,000원","된장찌개 6,000원",a,a,a,True,"콩국수 10,000원","콩국수 10,000원"
+train_4362.jpg,train/train_4362.jpg,이 엘리베이터 문에 붙어 있는 주의 사항 중 '기대면 추락 위험'이라는 문구가 적혀 있는 경고는 무엇을 주의하라는 의미인가요?,엘리베이터 문에 손을 대면 감전 위험이 있다,엘리베이터 문에 기대어도 안전하다,엘리베이터 문을 세게 밀면 문이 고장난다,엘리베이터 문에 기대면 문이 열리면서 추락할 위험이 있다,d,d,d,True,엘리베이터 문에 기대면 문이 열리면서 추락할 위험이 있다,엘리베이터 문에 기대면 문이 열리면서 추락할 위험이 있다
+train_4374.jpg,train/train_4374.jpg,이 간판에 적힌 'うめる 스프카레'의 의미 중 옳은 것은 무엇인가요?,일본의 유명한 관광지 이름,특정한 야채를 사용한 카레,할인 이벤트를 알리는 문구,채움을 뜻하는 말로 가득 채우겠다는 의미,d,d,d,True,채움을 뜻하는 말로 가득 채우겠다는 의미,채움을 뜻하는 말로 가득 채우겠다는 의미
+train_4389.jpg,train/train_4389.jpg,이 건물의 이름은 무엇인가요?,김대중문화센터,광주무역센터,김대중컨벤션센터,광주화랑,c,c,c,True,김대중컨벤션센터,김대중컨벤션센터
+train_4396.jpg,train/train_4396.jpg,이 건물 외벽에 적힌 지역 이름은 무엇인가요?,송파구,서초구,강남구,마포구,c,c,c,True,강남구,강남구
+train_4403.jpg,train/train_4403.jpg,이 부동산 중개사무소의 전화번호는 무엇인가요?,987-6543,721-7558,123-4567,555-1234,b,b,b,True,721-7558,721-7558
+train_4407.jpg,train/train_4407.jpg,이미지 속 문구 중 '함부로 가볍게 움직이지 말고 태산같이 조용하고 신중하라'는 말은 누구의 명언인가요?,이순신,김구,장영실,세종대왕,a,a,a,True,이순신,이순신
+train_4413.jpg,train/train_4413.jpg,이 표지판에 적힌 문구 중 올바른 내용은 무엇인가요?,소방용수 사용 금지,지상식 차량 출입 금지,5m 이내 주·정차 금지,주차 가능 구역입니다,c,c,c,True,5m 이내 주·정차 금지,5m 이내 주·정차 금지
+train_4421.jpg,train/train_4421.jpg,이 이미지에 보이는 '제공 Serving' 아래에 적힌 숫자 중 하나는 무엇인가요?,6061,6178,6073,6383,a,a,a,True,6061,6061
+train_4445.jpg,train/train_4445.jpg,사진 속 가격표에 적힌 'ORIHRO 과일 곤약 젤리'의 가격은 얼마인가요?,"13,490원","15,490원","14,900원","16,490원",b,b,b,True,"15,490원","15,490원"
+train_4448.jpg,train/train_4448.jpg,"이 기계에 붙어 있는 경고문에 따르면, 이 제어기 함을 함부로 열거나 기계를 만지면 어떤 법에 따라 처벌받나요?",소방기본법에 의거 처벌받는다,형법 제123조에 의거 처벌받는다,산업안전보건법에 의거 처벌받는다,도로 교통법 제68조에 의거 처벌받는다,d,d,d,True,도로 교통법 제68조에 의거 처벌받는다,도로 교통법 제68조에 의거 처벌받는다
+train_4475.jpg,train/train_4475.jpg,위 이미지에서 세탁기의 건조 모드 중 '標準'은 무엇을 의미하나요?,표준,울코스,고온,저온,a,a,a,True,표준,표준
+train_4478.jpg,train/train_4478.jpg,이미지에 보이는 벽돌에 적힌 회사명 중 하나가 아닌 것은 무엇인가요?,LG전자,Samsung,Micron,SK hynix,a,a,a,True,LG전자,LG전자
+train_4482.jpg,train/train_4482.jpg,사진 속 간판에 적힌 음식점 '금성'에서 전문으로 하는 음식이 아닌 것은 무엇인가요?,비빔밥,청국장,손두부,토종닭,a,a,a,True,비빔밥,비빔밥
+train_4522.jpg,train/train_4522.jpg,이미지에 보이는 조명 글자 중 'ACE' 앞에 어떤 글자가 부분적으로 보이나요?,PL,PE,SP,PA,c,d,d,False,SP,PA
+train_4529.jpg,train/train_4529.jpg,이 건물에 있는 학원의 주요 과목으로 올바른 것은 무엇인가요?,음악과 미술,체육과 영어,과학과 역사,수학과 영어,d,d,d,True,수학과 영어,수학과 영어
+train_4536.jpg,train/train_4536.jpg,이 사진에 보이는 간판 중 여성 전용이라는 문구가 있는 곳은 어디인가요?,BAR 2F,SKY LOUNGE,곰포차,여성전용,d,d,d,True,여성전용,여성전용
+train_4541.jpg,train/train_4541.jpg,이 사진에서 가장 큰 글씨로 적힌 깃발의 내용은 무엇인가요?,MOSK SURFING CLUB,PENTAPORT ROCK FESTIVAL,퇴사,CHERRY FILTER,c,c,c,True,퇴사,퇴사
+train_4548.jpg,train/train_4548.jpg,사진 속 제품 중에서 '3 PACK'이 표시된 과자는 무엇인가요?,빈치,쿠크다스,오리온,버터와플,b,b,b,True,쿠크다스,쿠크다스
+train_4550.jpg,train/train_4550.jpg,이 비석에 새겨진 진도-해남 농촌용수 연결사업 기념비를 세운 날짜는 언제인가요?,2020년 3월 20일,2019년 5월 15일,2022년 4월 1일,2021년 7월 12일,c,c,c,True,2022년 4월 1일,2022년 4월 1일
+train_4566.jpg,train/train_4566.jpg,이 표지판은 어디로 안내하고 있나요?,출구,매장 입구,주차장,화장실,c,c,c,True,주차장,주차장
+train_4576.jpg,train/train_4576.jpg,이 이미지에 보이는 다이어리 커버에 적힌 문구 중 올바른 것은 무엇인가요?,SSAFYlog 행복한 하루,SSAFYlog 기록하는 하루,STANLEY 기록하는 하루,STANLEY 행복한 하루,b,b,b,True,SSAFYlog 기록하는 하루,SSAFYlog 기록하는 하루
+train_4577.jpg,train/train_4577.jpg,이 건물 입구에 적힌 호텔 이름은 무엇인가요?,HARBORPARK,MOUNTAININN,OCEANVIEW,CITYHOTEL,a,a,a,True,HARBORPARK,HARBORPARK
+train_4585.jpg,train/train_4585.jpg,사진 속 담배갑에 적힌 금연 경고 문구는 무엇인가요?,담배는 중독성이 강합니다,남을 병들게 하는 길,흡연은 폐에 좋지 않습니다,건강을 지키는 첫걸음,b,b,b,True,남을 병들게 하는 길,남을 병들게 하는 길
+train_4592.jpg,train/train_4592.jpg,버스 승객 안전 규칙 중 잘못된 내용은 무엇인가요?,운행 중 자리 이동 안하기,차량이 승강장에 정확하게 미리 일어나지 않기,어르신 등 교통약자에게 자리 양보하기,차내에서 조용히 대화하고 휴대폰 사용 안하기,b,b,b,True,차량이 승강장에 정확하게 미리 일어나지 않기,차량이 승강장에 정확하게 미리 일어나지 않기
+train_4594.jpg,train/train_4594.jpg,이 사진에 보이는 간판에 적힌 상호명은 무엇인가요?,청림조경,서울조경,송림조경,한림조경,c,c,c,True,송림조경,송림조경
+train_4602.jpg,train/train_4602.jpg,사진 속 포켓몬 카드에 적혀 있는 포켓몬 이름은 무엇인가요?,피카츄,고오스,이브이,뮤츠,b,d,d,False,고오스,뮤츠
+train_4615.jpg,train/train_4615.jpg,이미지 속 제품 중 'LACTO PORE LIFTING' 제품의 용량은 얼마인가요?,60 pads / 150 mL / 5.0 fl. oz.,55 pads / 160 mL / 5.5 fl. oz.,45 pads / 130 mL / 4.0 fl. oz.,50 pads / 140 mL / 4.73 fl. oz.,d,d,d,True,50 pads / 140 mL / 4.73 fl. oz.,50 pads / 140 mL / 4.73 fl. oz.
+train_4632.jpg,train/train_4632.jpg,사진 속에서 '오징어채' 1봉지의 가격은 얼마인가요?,"8,000","5,000","6,000","4,500",b,b,b,True,"5,000","5,000"
+train_4637.jpg,train/train_4637.jpg,이 목욕탕의 이용 가능 시간은 언제인가요?,"15:00 - 24:00, 6:00 - 9:00","9:00 - 15:00, 24:00 - 6:00","10:00 - 22:00, 5:00 - 8:00","13:00 - 23:00, 7:00 - 10:00",a,a,a,True,"15:00 - 24:00, 6:00 - 9:00","15:00 - 24:00, 6:00 - 9:00"
+train_4642.jpg,train/train_4642.jpg,이곳에서 판매하는 연잎 아이스크림의 가격은 얼마인가요?,"5,000원","6,000원","3,000원","4,000원",d,d,d,True,"4,000원","4,000원"
+train_4646.jpg,train/train_4646.jpg,이 도로 표지판에 적힌 문구는 무엇인가요?,차량 진입 금지,속도 제한 구역,횡단보도,보행자 전용,c,c,c,True,횡단보도,횡단보도
+train_4686.jpg,train/train_4686.jpg,사진 속 LAN 케이블의 길이는 각각 얼마인가요?,각각 10m와 5m,각각 1m와 0.5m,각각 5m와 2m,각각 3m와 1m,c,c,c,True,각각 5m와 2m,각각 5m와 2m
+train_4687.jpg,train/train_4687.jpg,이 건물의 외벽에 적힌 글자는 무엇인가요?,카리나 오피스텔,카리나 빌딩,카리나 호텔,카리나 아파트,a,a,a,True,카리나 오피스텔,카리나 오피스텔
+train_4707.jpg,train/train_4707.jpg,이 사진 속 편의점 간판에 적힌 이름은 무엇인가요?,세븐일레븐,Seven-Eleven,7-ELEVEN,Seven Eleven,c,c,c,True,7-ELEVEN,7-ELEVEN
+train_4722.jpg,train/train_4722.jpg,이 간판에 적힌 성형외과의 위치는 어디인가요?,신용타워 4층,신용타워 3층,신용타워 2층,신용타워 5층,a,a,a,True,신용타워 4층,신용타워 4층
+train_4739.jpg,train/train_4739.jpg,이 건물 앞 안내판에 적혀 있지 않은 내용은 무엇인가요?,치과,리프팅,피부과,비만클리닉,a,a,a,True,치과,치과
+train_4743.jpg,train/train_4743.jpg,지구 행운의 편지 이벤트에서 배민 1만원권은 몇 명에게 주나요?,1명,30명,100명,50명,d,d,d,True,50명,50명
+train_4759.jpg,train/train_4759.jpg,"이 건물에 붙어 있는 'World Smart City Expo' 행사 포스터에 따르면, 행사는 언제 개최되나요?",2025년 7월 15일 ~ 17일,2022년 9월 5일 ~ 7일,2023년 8월 1일 ~ 3일,2024년 6월 10일 ~ 12일,a,a,a,True,2025년 7월 15일 ~ 17일,2025년 7월 15일 ~ 17일
+train_4773.jpg,train/train_4773.jpg,이 안내판에 적힌 내용은 무엇인가요?,WELCOME 3rd BIRTHDAY,WELCOME 2nd ANNIVERSARY,WELCOME 1st BIRTHDAY,WELCOME 1st ANNIVERSARY,c,c,c,True,WELCOME 1st BIRTHDAY,WELCOME 1st BIRTHDAY
+train_4777.jpg,train/train_4777.jpg,사진 속 'NO SMOKING' 표지판에 적힌 내용 중 올바른 것은 무엇인가요?,흡연 시 경고 없음,흡연 구역 지정,흡연은 허용됨,흡연 절대 금지,d,d,d,True,흡연 절대 금지,흡연 절대 금지
+train_4778.jpg,train/train_4778.jpg,이 간판에 적힌 문구는 무엇인가요?,김광석 거리 축제,김광석 기념관,김광석 음악 공연장,김광석 다시그리기 길,d,d,d,True,김광석 다시그리기 길,김광석 다시그리기 길
+train_4779.jpg,train/train_4779.jpg,이 건물에 입점한 브랜드 이름은 무엇인가요?,ZARA,GIORDANO,UNIQLO,H&M,b,b,b,True,GIORDANO,GIORDANO
+train_4784.jpg,train/train_4784.jpg,사진 속 노란색 교통 표지판에 적힌 제한 속도는 무엇인가요?,30,40,50,20,d,d,d,True,20,20
+train_4789.jpg,train/train_4789.jpg,이 공사장 안전 울타리에 적힌 문구는 무엇인가요?,출입 금지,공사 중 주의,안전 제일,작업 중,c,c,c,True,안전 제일,안전 제일
+train_4792.jpg,train/train_4792.jpg,무플론에 대한 설명 중 옳은 것은 무엇인가요?,먹이는 주로 고기이다.,수컷의 뿔은 암컷의 뿔에 비해 매우 작다.,야생 양 중에서 가장 큰 종이다.,"수컷의 뿔은 크고, 암컷의 뿔은 이에 비해 매우 작다.",d,d,d,True,"수컷의 뿔은 크고, 암컷의 뿔은 이에 비해 매우 작다.","수컷의 뿔은 크고, 암컷의 뿔은 이에 비해 매우 작다."
+train_4793.jpg,train/train_4793.jpg,왼쪽 제품 포장지에 적힌 가격은 얼마인가요?,"\3,000","\5,000","\4,000","\2,500",a,a,a,True,"\3,000","\3,000"
+train_4797.jpg,train/train_4797.jpg,화이트보드에 적힌 맛 투표 항목 중 2번은 무엇인가요?,복숭아,샤머,레몬,자몽,c,c,c,True,레몬,레몬
+train_4814.jpg,train/train_4814.jpg,사진 속 안내문에서 퇴실 시에 확인하라고 하는 것은 무엇인가요?,쓰레기통 비우기,컴퓨터 전원 끄기,책상과 의자 정리,냉난방기와 전등 전원,d,d,d,True,냉난방기와 전등 전원,냉난방기와 전등 전원
+train_4821.jpg,train/train_4821.jpg,이 음료 라벨에 적힌 매장 이름은 무엇인가요?,홍대점,명동점,강남역점,데헤란로점,d,d,d,True,데헤란로점,데헤란로점
+train_4833.jpg,train/train_4833.jpg,이 사진에 있는 도로변 표지판에 적힌 내용은 무엇인가요?,주차금지 견인지역,속도 제한 30km,횡단보도 주의,주차허용 구역,a,a,a,True,주차금지 견인지역,주차금지 견인지역
+train_4834.jpg,train/train_4834.jpg,"이 표지판에 따르면, '나라(Nara)' 방향은 어떤 번호로 표시되어 있나요?",3,1,4,2,d,d,d,True,2,2
+train_4842.jpg,train/train_4842.jpg,이미지에 보이는 인센스 스틱 패키지 중에서 'LEMON GRASS' 향의 인센스는 어떤 색상 박스에 담겨 있나요?,연두색 박스,하얀색 박스,노란색 박스,회색 박스,a,a,a,True,연두색 박스,연두색 박스
+train_4849.jpg,train/train_4849.jpg,이 건물의 이름은 무엇입니까?,경희빌딩,ADT,테헤란빌딩,케이티텔레캅,a,a,a,True,경희빌딩,경희빌딩
+train_4850.jpg,train/train_4850.jpg,"ANS 베이커리 허니코코의 영양 정보에 따르면, 65g당 몇 칼로리인가요?",250 kcal,314 kcal,180 kcal,400 kcal,b,b,b,True,314 kcal,314 kcal
+train_4859.jpg,train/train_4859.jpg,OOZY COFFEE 매장 입구에 적힌 할인 이벤트 내용은 무엇인가요?,모든 음료 20% 할인,건대&세종대생 직원의 이벤트 10% 할인,주말 한정 15% 할인,첫 방문 고객 무료 음료 제공,b,b,b,True,건대&세종대생 직원의 이벤트 10% 할인,건대&세종대생 직원의 이벤트 10% 할인
+train_4862.jpg,train/train_4862.jpg,2026년 우리가 바라는 안전한 학교 공모전의 접수 기간은 언제부터 언제까지인가요?,2026. 8. 1.(토) ~ 10. 15.(목),2026. 7. 15.(수) ~ 9. 30.(금),2026. 7. 1.(수) ~ 9. 11.(금),2026. 6. 1.(월) ~ 8. 31.(월),c,c,c,True,2026. 7. 1.(수) ~ 9. 11.(금),2026. 7. 1.(수) ~ 9. 11.(금)
+train_4882.jpg,train/train_4882.jpg,사진 속 간판에 적힌 메뉴가 아닌 것은 무엇인가요?,하모회,생고기낙지탕탕이,병어회,참치회,d,d,d,True,참치회,참치회
+train_4896.jpg,train/train_4896.jpg,사진 속 'Salady' 간판 아래에 적힌 전화번호는 무엇인가요?,T.822.7999,T.828.7299,T.822.7290,T.822.7299,d,d,d,True,T.822.7299,T.822.7299
+train_4911.jpg,train/train_4911.jpg,이미지에 있는 파란색 열쇠고리에 적혀 있는 글자는 무엇인가요?,행복,사랑,행운,용기,d,c,c,False,용기,행운
+train_4919.jpg,train/train_4919.jpg,지하철 화면에 표시된 목적지는 어디인가요?,서울역행,강남행,용산행,인천행,c,c,c,True,용산행,용산행
+train_4942.jpg,train/train_4942.jpg,이 수족관 설명문에 따르면 쥐치가 위험을 느끼면 하는 행동은 무엇인가요?,입을 크게 벌린다,빠르게 도망친다,긴 등지느러미 가시를 세워 바위 등에 몸을 고정한다,몸 색깔을 바꾼다,c,c,c,True,긴 등지느러미 가시를 세워 바위 등에 몸을 고정한다,긴 등지느러미 가시를 세워 바위 등에 몸을 고정한다
+train_4944.jpg,train/train_4944.jpg,이 간판에 적힌 역 이름은 무엇인가요?,추억역,남춘천,미래역,춘천역,b,b,b,True,남춘천,남춘천
+train_4951.jpg,train/train_4951.jpg,이 사진에 보이는 역 이름은 무엇인가요?,오송역,오수역,오송역사,오산역,a,a,a,True,오송역,오송역
+train_4969.jpg,train/train_4969.jpg,이미지 속 안내 문구에 따르면 어떤 행동을 하지 말아야 하나요?,큰 소리로 떠들지 말아주세요,앞 뒤 자리를 차지 말아주세요,휴대폰 사용을 금지합니다,음식을 먹지 말아주세요,b,b,b,True,앞 뒤 자리를 차지 말아주세요,앞 뒤 자리를 차지 말아주세요
+train_4990.jpg,train/train_4990.jpg,하얀 쟁반 위에 놓인 물건들 중에서 'BROWN'이라는 글자가 적혀 있는 것은 무엇인가요?,종이 상자,플라스틱 통,물티슈,간식 봉지,c,c,c,True,물티슈,물티슈
+train_4992.jpg,train/train_4992.jpg,이 거리에서 볼 수 있는 '노래방' 간판의 색깔은 무엇인가요?,파란색,빨간색,초록색,노란색,a,b,b,False,파란색,빨간색
+train_5018.jpg,train/train_5018.jpg,이 교통 표지판에 적힌 '양보'의 의미로 알맞은 것은 무엇인가요?,정지 후 출발하는 것,속도를 높이는 것,다른 차량에게 우선권을 주는 것,길을 먼저 건너는 것,c,c,c,True,다른 차량에게 우선권을 주는 것,다른 차량에게 우선권을 주는 것
+train_5021.jpg,train/train_5021.jpg,이 사진에 보이는 지하철 출입구는 몇 번 출입구인가요?,4번 출입구,3번 출입구,1번 출입구,2번 출입구,d,d,d,True,2번 출입구,2번 출입구
+train_5053.jpg,train/train_5053.jpg,이 건물 3층에 있는 상호명은 무엇인가요?,스시야안,The 와치,MUS - MAN'S SHOP,코믹스 그라운드 3F,c,d,d,False,MUS - MAN'S SHOP,코믹스 그라운드 3F
+train_5065.jpg,train/train_5065.jpg,백색 칠판에 적힌 실험 주제는 무엇인가요?,맑은 NaCl과 CO2를 활용한 고순도 Na2CO3 제조,맑은 Na2SO4와 CO2를 활용한 고순도 Na2CO3 제조,맑은 Na2SO4와 O2를 활용한 고순도 Na2CO3 제조,맑은 NaCl과 O2를 활용한 고순도 Na2CO3 제조,b,b,b,True,맑은 Na2SO4와 CO2를 활용한 고순도 Na2CO3 제조,맑은 Na2SO4와 CO2를 활용한 고순도 Na2CO3 제조
+train_5078.jpg,train/train_5078.jpg,이 건물에 입주해 있는 의료 기관 중 '신경과·통증의학과·정형외과'가 위치한 층은 어디인가요?,3층,2층,4층,1층,a,a,a,True,3층,3층
+train_5100.jpg,train/train_5100.jpg,이 버스 정류장 10번 승강장의 목적지는 어디인가요?,대전,서울,부산,성남,d,d,d,True,성남,성남
+train_5116.jpg,train/train_5116.jpg,사진 속 건물에 적힌 역 이름은 무엇인가요?,부산역,서울역,광주역,대전역,a,a,a,True,부산역,부산역
+train_5130.jpg,train/train_5130.jpg,이 간판에 적힌 치킨 이름은 무엇인가요?,양념 치킨,바베큐 치킨,홀랄라 치킨,후라이드 치킨,c,c,c,True,홀랄라 치킨,홀랄라 치킨
+train_5160.jpg,train/train_5160.jpg,이 과자 봉지에 적힌 맛은 무엇인가요?,초코-바나나,바닐라-체리,딸기-블루베리스소다,사과-포도,c,c,c,True,딸기-블루베리스소다,딸기-블루베리스소다
+train_5197.jpg,train/train_5197.jpg,왼쪽 위 자판기에서 판매하는 상품의 이름은 무엇인가요?,초코미니 인형키링,플라워 에코백,캣타워 마그넷,매직 보자기,c,c,c,True,캣타워 마그넷,캣타워 마그넷
+train_5201.jpg,train/train_5201.jpg,사진에서 메로나맛우유의 가격은 얼마인가요?,"\1,800","\2,000","\1,500","\2,500",a,a,a,True,"\1,800","\1,800"
+train_5209.jpg,train/train_5209.jpg,사진 속 트롤리 키스 미니(Trolli Kiss minis) 젤리 봉지당 중량은 얼마인가요?,100g,110g,103g,105g,a,c,c,False,100g,103g
+train_5214.jpg,train/train_5214.jpg,이 건물에 있는 한식 뷔페 식당의 이름은 무엇인가요?,한식 다담 뷔페,한식 뷔페 다담,다담 한식 뷔페,다담 한식 식당,c,c,c,True,다담 한식 뷔페,다담 한식 뷔페
+train_5230.jpg,train/train_5230.jpg,사진 속 킨더 초콜릿 상자에 적힌 무게는 얼마인가요?,200g,100g,50g,150g,b,b,b,True,100g,100g
+train_5238.jpg,train/train_5238.jpg,이 장소에서 긴급상황 발생 시 신고할 번호는 무엇인가요?,110,119,112,114,c,c,c,True,112,112
+train_5245.jpg,train/train_5245.jpg,이 가게의 이름은 무엇인가요?,LYDIAa,LYDIA,LYDA,LYDiA,d,d,d,True,LYDiA,LYDiA
+train_5259.jpg,train/train_5259.jpg,이 건물의 간판에 적힌 병원 이름은 무엇인가요?,CHA 의과학대학교 강남차병원,서울 중앙 병원,CHA 의과학대학교 서울병원,강남 서울 대학교 병원,a,a,a,True,CHA 의과학대학교 강남차병원,CHA 의과학대학교 강남차병원
+train_5265.jpg,train/train_5265.jpg,이 버스 정류장에서 107번 버스가 도착 예정인 시간은 얼마입니까?,4분,3분,8분,11분,d,d,d,True,11분,11분
+train_5266.jpg,train/train_5266.jpg,안랩 방문객은 안내를 받기 위해 어느 층 안내 데스크로 가야 하나요?,1층,B1층,B2~B4층,2층,d,d,d,True,2층,2층
+train_5269.jpg,train/train_5269.jpg,이 사진에 보이는 간판에 적힌 단어는 무엇인가요?,성동1동미력정원,성동2동미력공원,성동2동미력정원,성동3동미력정원,c,c,c,True,성동2동미력정원,성동2동미력정원
+train_5274.jpg,train/train_5274.jpg,이 책의 제목은 무엇인가요?,데이터 과학과 인공지능,금융 투자 전략 입문,금융 데이터 분석을 위한 파이썬 판다스,파이썬과 머신러닝 기초,c,c,c,True,금융 데이터 분석을 위한 파이썬 판다스,금융 데이터 분석을 위한 파이썬 판다스
+train_5276.jpg,train/train_5276.jpg,사진 속 첫 번째 가게 이름은 무엇인가요?,광어 우럭 모임회,아락,더벤티,커피하우스,b,b,b,True,아락,아락
+train_5277.jpg,train/train_5277.jpg,사진 속 '음주 측정기' 포장지에 적힌 문구 중 올바른 것은 무엇인가요?,복잡한 사용,간편한 휴대,부정확한 측정,어려운 조작,b,b,b,True,간편한 휴대,간편한 휴대
+train_5280.jpg,train/train_5280.jpg,사진 속 파란색 현수막에 적힌 서비스는 무엇인가요?,빠른 음식 배달 서비스,무료 전국 배송 서비스,당일배송 고속버스 택배,해외배송 특급 택배,c,c,c,True,당일배송 고속버스 택배,당일배송 고속버스 택배
+train_5306.jpg,train/train_5306.jpg,사진 속 노트에 적힌 '드미트리 마론첸코의 <Cut off>'에 관한 설명 중 옳은 것은 무엇인가요?,아이폰으로 촬영한 사진이다.,드미트리 마론첸코는 러시아 사관가가 아니다.,사진에는 성동감 있는 포착이 적다.,드미트리 마론첸코는 한국 작가이다.,a,b,b,False,아이폰으로 촬영한 사진이다.,드미트리 마론첸코는 러시아 사관가가 아니다.
+train_5311.jpg,train/train_5311.jpg,이 건물 5층에 위치한 치과 이름은 무엇인가요?,이지웰그린치과,이지웰치과,이지웰블루치과,이지웰레드치과,c,b,b,False,이지웰블루치과,이지웰치과
+train_5315.jpg,train/train_5315.jpg,이 주유소에서 고급 휘발유의 가격은 얼마인가요?,1729,1859,2009,1500,c,c,c,True,2009,2009
+train_5332.jpg,train/train_5332.jpg,이 건물 입구에 붙어 있는 빨간색 표지판에 적힌 '대피소'는 무슨 뜻인가요?,대피소는 은행 영업시간을 알리는 표지판이다,대피소는 비상 시 피난하는 장소를 의미한다,대피소는 음식점 이름이다,대피소는 주차장을 나타내는 표지판이다,b,b,b,True,대피소는 비상 시 피난하는 장소를 의미한다,대피소는 비상 시 피난하는 장소를 의미한다
+train_5334.jpg,train/train_5334.jpg,이 사진에 보이는 'E/V 비상사다리함'은 무엇을 위한 용도일까요?,화재 진압용 소화전,엘리베이터 비상사다리 보관함,전기실 안전장비함,유수검지장치 보관함,b,b,b,True,엘리베이터 비상사다리 보관함,엘리베이터 비상사다리 보관함
+train_5343.jpg,train/train_5343.jpg,이 지도에서 '현재 위치'를 나타내는 표시는 무엇인가요?,현재 위치,슬라임신동,안심반사경,도로표지병,a,a,a,True,현재 위치,현재 위치
+train_5355.jpg,train/train_5355.jpg,사진 속 안경닦이 천에 적힌 브랜드 이름은 무엇인가요?,LensWipe,GlasSON,OptiCare,CleanEye,b,b,b,True,GlasSON,GlasSON
+train_5363.jpg,train/train_5363.jpg,1번 파티에 속한 플레이어 중 '루페온' 서버가 아닌 서버는 어디인가요?,뚱후니,방토라,히후땅,태경비,d,c,c,False,태경비,히후땅
+train_5364.jpg,train/train_5364.jpg,이 버스 정류장 전광판에 표시된 '140(여유)'는 무엇을 의미하나요?,버스 정원 여유 인원,운행 종료 시간,운행 대기 시간,버스 번호,a,d,d,False,버스 정원 여유 인원,버스 번호
+train_5375.jpg,train/train_5375.jpg,이 가게에서 머리핀과 머리끈을 판매하는 브랜드 이름은 무엇인가요?,HAIRZONE,STYLEME,D'TALE,HAIRART,c,c,c,True,D'TALE,D'TALE
+train_5384.jpg,train/train_5384.jpg,이 문구가 붙어 있는 방은 무엇이라고 적혀 있나요?,사무실 Office,휴게실 Rest Area,통역실 Booth A,회의실 Room B,c,c,c,True,통역실 Booth A,통역실 Booth A
+train_5387.jpg,train/train_5387.jpg,이 건물 2층에 위치한 '율핏'에서는 어떤 서비스를 제공한다고 적혀 있나요?,1:1PT / 그룹PT,영어 학원,커피 판매,요가 수업,a,a,a,True,1:1PT / 그룹PT,1:1PT / 그룹PT
+train_5395.jpg,train/train_5395.jpg,이 치과의 이름은 무엇인가요?,서울치과,바른이 치과,김철수 치과,이도훈 치과,d,d,d,True,이도훈 치과,이도훈 치과
+train_5403.jpg,train/train_5403.jpg,사진 속 파란색 음료의 브랜드 이름은 무엇인가요?,메가 MGC 커피,포카리스웨트,게토레이,파워 에이드,d,d,d,True,파워 에이드,파워 에이드
+train_5432.jpg,train/train_5432.jpg,사진 속 안내문에서 '양(미)'가 나타내는 시간은 언제인가요?,오전 7시~9시,오후 1시~3시,오전 9시~11시,오후 5시~7시,b,b,b,True,오후 1시~3시,오후 1시~3시
+train_5434.jpg,train/train_5434.jpg,사진 속 커피숍 간판에 적힌 이름은 무엇인가요?,COMPOSE COFFEE,유정보석,구구 떡볶이,PARIS BAGUETTE,a,a,a,True,COMPOSE COFFEE,COMPOSE COFFEE
+train_5436.jpg,train/train_5436.jpg,이 골든 티켓에서 당첨 등수는 무엇인가요?,1등 당첨,3등 당첨,4등 당첨,2등 당첨,b,b,b,True,3등 당첨,3등 당첨
+train_5437.jpg,train/train_5437.jpg,엘리베이터 문에 붙어 있는 경고 문구 중 '손대지 마시오'는 어떤 의미인가요?,문 앞에서 기다리라는 안내,엘리베이터 문을 밀라는 지시,손을 대지 말라는 경고,문을 세게 닫으라는 안내,c,c,c,True,손을 대지 말라는 경고,손을 대지 말라는 경고
+train_5441.jpg,train/train_5441.jpg,사진 속 간판에 적힌 전화번호는 무엇인가요?,031-987-6543,042-123-4567,010-1111-2222,042-485-2650,d,d,d,True,042-485-2650,042-485-2650
+train_5442.jpg,train/train_5442.jpg,왼쪽 배너에 적힌 음식 이름은 무엇인가요?,오마카세 모듬회,불고기 정식,김치찌개,초밥 세트,a,a,a,True,오마카세 모듬회,오마카세 모듬회
+train_5445.jpg,train/train_5445.jpg,세 개의 상자에 적힌 문구 중 빨간색 상자에 적힌 문구는 무엇인가요?,너무 멋있어,항상 행복하세요,오늘 하루도 힘내세요~,어른인데 나가 놀고 싶어요,c,c,c,True,오늘 하루도 힘내세요~,오늘 하루도 힘내세요~
+train_5478.jpg,train/train_5478.jpg,"스마트오피스텔 차량 무료 등록 안내에 따르면, 입주민 명의 이외의 차량이 유료로 주차하려면 어떻게 해야 합니까?",입주민 명의 차량과 동일하게 등록된다,관리사무소에 방문하여 신청해야 한다,입주민이 직접 ㈜에이엔텍에 전화로 신청해야 한다,무료로 등록할 수 있다,c,c,c,True,입주민이 직접 ㈜에이엔텍에 전화로 신청해야 한다,입주민이 직접 ㈜에이엔텍에 전화로 신청해야 한다
+train_5479.jpg,train/train_5479.jpg,이 식당의 상호명은 무엇인가요?,이웃집 아저씨가 튀겨주는,산토리 프리미엄 몰츠,쿠시카츠 오지상,오사카식 튀김꼬치,c,c,c,True,쿠시카츠 오지상,쿠시카츠 오지상
+train_5481.jpg,train/train_5481.jpg,이 사진 속에 적힌 '강민경 자리' 안내문 아래쪽에 그려진 그림은 무엇인가요?,음료수 캔과 병,와인잔과 맥주잔,맥주병과 소주병,커피잔과 컵,c,c,c,True,맥주병과 소주병,맥주병과 소주병
+train_5483.jpg,train/train_5483.jpg,현재까지 작성된 자기소개서를 어디로 제출해야 하나요?,admin@honam.ac.kr,2021055@honam.ac.kr,contact@honam.ac.kr,2021055@honam.edu,b,b,b,True,2021055@honam.ac.kr,2021055@honam.ac.kr
+train_5486.jpg,train/train_5486.jpg,BBQ 통김말이 가격으로 맞는 것은 무엇인가요?,"7,000원",2.0/6.0 원,"2,000원","6,000원",b,b,b,True,2.0/6.0 원,2.0/6.0 원
+train_5492.jpg,train/train_5492.jpg,이 문구에서 '금지합니다'라는 단어가 의미하는 것은 무엇인가요?,모든 출입을 허용한다,모든 출입을 금지한다,직원 외 출입을 금지한다,직원 외 출입을 허용한다,c,c,c,True,직원 외 출입을 금지한다,직원 외 출입을 금지한다
+train_5506.jpg,train/train_5506.jpg,이미지에 적힌 '강남구' 표지판 아래에 있는 문구 중 맞는 것은 무엇인가요?,강남을 힘차게! 시민을 신나게! 강남 대전환!,강남을 힘차게! 구민을 신나게! 강남 대혁명!!,강남을 힘차게! 구민을 신나게! 강남 대전환!!,강남을 힘차게! 구민을 신나게! 강남 대혁신!!,c,c,c,True,강남을 힘차게! 구민을 신나게! 강남 대전환!!,강남을 힘차게! 구민을 신나게! 강남 대전환!!
+train_5509.jpg,train/train_5509.jpg,이 광고문구에서 소개하는 서비스는 무엇과 관련이 있나요?,음식 배달 서비스,교육 콘텐츠 서비스,금융지능 서비스,여행 예약 서비스,c,c,c,True,금융지능 서비스,금융지능 서비스
+train_5514.jpg,train/train_5514.jpg,다음 중 이미지 속에 있는 표지판에 적힌 내용이 아닌 것은 무엇인가요?,낭만부자 주차장,제주 낭만 포레스트,강호장군 주차장,낭만부자,c,c,c,True,강호장군 주차장,강호장군 주차장
+train_5526.jpg,train/train_5526.jpg,이 비석에 새겨진 시의 제목은 무엇인가요?,가을의 서정,미인의 곡,생명의 노래,추억의 강,b,b,b,True,미인의 곡,미인의 곡
+train_5527.jpg,train/train_5527.jpg,GS25 초특가 세일 행사에서 8월 한 달 동안 딱 한 달만 진행되는 CJ 맛밤 60G 4팩 세트의 가격은 얼마인가요?,"3,600원","3,900원","14,500원","2,300원",c,b,b,False,"14,500원","3,900원"
+train_5539.jpg,train/train_5539.jpg,이 건물 간판에 적힌 호텔의 이름은 무엇인가요?,그랜드 HOTEL,아카데미 모텔,서울 호텔,아카데미 HOTEL,d,d,d,True,아카데미 HOTEL,아카데미 HOTEL
+train_5549.jpg,train/train_5549.jpg,이 건물에서 진행하는 전시회의 주인공은 누구인가요?,레오나르도 다 빈치,클로드 모네,빈센트 반 고흐,파블로 피카소,c,c,c,True,빈센트 반 고흐,빈센트 반 고흐
+train_5552.jpg,train/train_5552.jpg,이 맥주 캔에 적힌 '프린체'와 '당질' 관련 문구는 무엇인가요?,프린체 50% 당질 ON,프린체 70% 당질 ON,프린체 50% 당질 OFF,프린체 70% 당질 OFF,d,d,d,True,프린체 70% 당질 OFF,프린체 70% 당질 OFF
+train_5557.jpg,train/train_5557.jpg,이 사진에 보이는 편의점의 이름은 무엇인가요?,CU,이마트24,GS25,7-Eleven,c,c,c,True,GS25,GS25
+train_5568.jpg,train/train_5568.jpg,이 책 표지에 적힌 내용 중 이 책이 다루는 분야가 아닌 것은 무엇인가요?,항공법,철도시설법,한국철도공사법,철도산업발전기본법,a,a,a,True,항공법,항공법
+train_5576.jpg,train/train_5576.jpg,이 사진에 보이는 자동차 번호판의 번호는 무엇인가요?,39고 5023,39고 5302,39고 5033,39고 5032,d,d,d,True,39고 5032,39고 5032
+train_5600.jpg,train/train_5600.jpg,이 트램이 향하는 목적지는 어디인가요?,Causeway Bay,Happy Valley,Kennedy Town,Central,c,c,c,True,Kennedy Town,Kennedy Town
+train_5610.jpg,train/train_5610.jpg,이곳은 어떤 종류의 공간인가요?,회의실,휴게실,SELF CAFE,자판기 코너,c,c,c,True,SELF CAFE,SELF CAFE
+train_5613.jpg,train/train_5613.jpg,VOLT BEAN 요일 이벤트에서 금요일에 할인하는 음료는 무엇인가요?,딸기라떼,복숭아아이스티,자두에이드,다크원아메리카노,c,a,a,False,자두에이드,딸기라떼
+train_5624.jpg,train/train_5624.jpg,이미지에 보이는 만화책 『하이큐!!』 시리즈에서 7권의 표지에 그려진 캐릭터의 모습은 어떤가요?,공을 받으려는 모습,앞을 보고 점프하는 모습,뒤를 돌아보며 서 있는 모습,앉아서 쉬고 있는 모습,a,c,c,False,공을 받으려는 모습,뒤를 돌아보며 서 있는 모습
+train_5690.jpg,train/train_5690.jpg,이 사진 속 표지판에 적힌 도로 이름은 무엇인가요?,역삼로 12길,테헤란로 33길,삼성로 21길,강남대로 45길,b,b,b,True,테헤란로 33길,테헤란로 33길
+train_5692.jpg,train/train_5692.jpg,텐퍼센트 메뉴에서 'Parfait' 종류에 해당하는 음료가 아닌 것은?,탐탐초코파르페,탐탐커피파르페,탐탐말차파르페,딸기딸기파르페,c,c,c,True,탐탐말차파르페,탐탐말차파르페
+train_5711.jpg,train/train_5711.jpg,이 건물 외벽에 적힌 글자는 무엇인가요?,Better Book,Butter Book,Battery Book,Bitter Book,b,b,b,True,Butter Book,Butter Book
+train_5729.jpg,train/train_5729.jpg,이 사진에 나온 대한지방행정공제회의 2026년도 신입직원 채용 필기전형 시험 날짜는 언제인가요?,2026년 6월 6일,2026년 5월 6일,2025년 6월 6일,2026년 7월 6일,a,a,a,True,2026년 6월 6일,2026년 6월 6일
+train_5741.jpg,train/train_5741.jpg,이 제품의 정식 명칭은 무엇인가요?,multivitamin gummy jelly,energy star multivitamins,HerbaLand vegetarian vitamin,HerbaLand energy booster,b,b,b,True,energy star multivitamins,energy star multivitamins
+train_5750.jpg,train/train_5750.jpg,사진 속에서 '休足美脚' 제품의 가격은 얼마입니까?,598엔,1680엔,855엔,778엔,d,d,d,True,778엔,778엔
+train_5751.jpg,train/train_5751.jpg,이 카페의 이름은 무엇인가요?,블러리 커피,커피 서너,쿠락부 카페,서너 쿠락부,d,d,d,True,서너 쿠락부,서너 쿠락부
+train_5765.jpg,train/train_5765.jpg,이 매장의 브랜드 이름은 무엇인가요?,STARBUCKS,GODIVA,TWOSOME PLACE,LAVAZZA,b,b,b,True,GODIVA,GODIVA
+train_5769.jpg,train/train_5769.jpg,냉장고에 들어있는 캔 음료의 브랜드 이름은 무엇인가요?,Sprite,All Free,Pepsi,Coca Cola,b,b,b,True,All Free,All Free
+train_5773.jpg,train/train_5773.jpg,이 건물에 있는 가게 중 '두피&탈모' 서비스를 제공하는 곳의 이름은 무엇인가요?,보듬동물병원,김소영 뷰티플러스,수학에 미친,두피&탈모,d,d,d,True,두피&탈모,두피&탈모
+train_5778.jpg,train/train_5778.jpg,사진 속 건물에 적힌 글씨 중에서 회계 및 세무 관련 서비스를 제공하는 곳의 이름은 무엇인가요?,제일정보컴퓨터학원,친환경수소전기버스,동남회계·세무법인,종로실용음악학원,c,c,c,True,동남회계·세무법인,동남회계·세무법인
+train_5791.jpg,train/train_5791.jpg,"이 지하철역에서 수인분당선, 2호선, 5호선으로 갈아타려면 어느 방향으로 가야 하나요?",위쪽으로 간다,왼쪽으로 간다,아래쪽으로 간다,오른쪽으로 간다,c,c,c,True,아래쪽으로 간다,아래쪽으로 간다
+train_5808.jpg,train/train_5808.jpg,'우리동네GS' 앱으로 편의점/마트를 이용할 때 GS Pay 결제 시 제공되는 혜택은 무엇인가요?,무료 배달,최대 5% 할인,최대 10% 할인+적립,3천원 할인,c,c,c,True,최대 10% 할인+적립,최대 10% 할인+적립
+train_5810.jpg,train/train_5810.jpg,위 이미지에 표시된 장소는 어디인가요?,기계실,통제구역,공조기계실,전기실,a,c,c,False,기계실,공조기계실
+train_5818.jpg,train/train_5818.jpg,칠리 토마토 컵라면 옆에 놓인 과자는 무엇인가요?,KitKat,Pocky,Pepero,Pretz,d,d,d,True,Pretz,Pretz
+train_5825.jpg,train/train_5825.jpg,이 건물 2층에 있는 학원 이름은 무엇인가요?,365 코너,한인동 제과 제빵 학원,오디션 동전 노래연습장,MG 새마을금고,b,b,b,True,한인동 제과 제빵 학원,한인동 제과 제빵 학원
+train_5839.jpg,train/train_5839.jpg,이 사진 속 상자에 적힌 'aCafela simply' 제품 중 한 가지 맛은 무엇인가요?,바닐라 라떼,아메리카노,로어슈거 라떼,카푸치노,b,c,c,False,아메리카노,로어슈거 라떼
+train_5844.jpg,train/train_5844.jpg,이미지에 보이는 과자 중에서 '버터와플' 과자 상자에는 무엇이라고 적혀 있나요?,바삭한 식감의 와플,과자의 귀족 버터와플,달콤한 맛의 와플,고소한 맛의 버터와플,b,b,b,True,과자의 귀족 버터와플,과자의 귀족 버터와플
+train_5897.jpg,train/train_5897.jpg,사진 속 전기버스에 적힌 문구는 무엇인가요?,"깨끗한 공기, 전기버스와 함께",친환경 버스와 함께 가요,서울시민을 위한 전기버스,전기버스 타고 숨 쉬는 서울로,d,d,d,True,전기버스 타고 숨 쉬는 서울로,전기버스 타고 숨 쉬는 서울로
+train_5898.jpg,train/train_5898.jpg,이 유리잔에 적혀 있는 위스키 브랜드 이름은 무엇인가요?,MAKER'S MARK,JIM BEAM,JACK DANIEL'S,JAMESON,b,b,b,True,JIM BEAM,JIM BEAM
+train_5906.jpg,train/train_5906.jpg,아래 책들 중 'Why?' 시리즈가 다루고 있는 주제가 아닌 것은 무엇인가요?,사춘기와 성,똥,공룡,우주 탐사,d,d,d,True,우주 탐사,우주 탐사
+train_5910.jpg,train/train_5910.jpg,이 현수막에 적힌 상점가의 이름은 무엇인가요?,인동로데오상가,주차장 모닝,전국제일,모닝 BAR,a,a,a,True,인동로데오상가,인동로데오상가
+train_5916.jpg,train/train_5916.jpg,이 신발 매장의 브랜드 이름은 무엇인가요?,BIRKENSTOCK,NEW BALANCE,ADIDAS,NIKE,a,a,a,True,BIRKENSTOCK,BIRKENSTOCK
+train_5925.jpg,train/train_5925.jpg,이 공사 현장 출입문 위에 적힌 조경공사 위치는 어디인가요?,화성동탄2 여울공원 지하주차장 하부 국제자가격원 조경공사,화성동탄1 공원 지하주차장 상부 국제자가격원 조경공사,화성동탄2 여울공원 지하주차장 상부 국제자가격원 조경공사,화성동탄1 공원 지하주차장 하부 국제자가격원 조경공사,c,c,c,True,화성동탄2 여울공원 지하주차장 상부 국제자가격원 조경공사,화성동탄2 여울공원 지하주차장 상부 국제자가격원 조경공사
+train_5927.jpg,train/train_5927.jpg,사진 속에서 '동원 골든 스위트콘' 1+1 행사 가격은 얼마인가요?,"3,000원","2,240원","2,800원","1,300원",c,c,c,True,"2,800원","2,800원"
+train_5929.jpg,train/train_5929.jpg,사진 속에서 'Almond pain au'의 가격은 얼마인가요?,5.0,4.0,6.0,4.5,a,a,a,True,5.0,5.0
+train_5930.jpg,train/train_5930.jpg,오늘의 이행시에서 '추위'와 관련된 내용으로 맞는 것은 무엇인가요?,따뜻한 커피 한잔,시원한 맥주 한 잔,추어탕 한 그릇...,위모 소주 한 병이요~,c,c,c,True,추어탕 한 그릇...,추어탕 한 그릇...
+train_5954.jpg,train/train_5954.jpg,이 건물의 간판에 적힌 글자는 무엇인가요?,맑은 유치원,푸른 어린이집,행복한 유치원,바른 어린이집,d,d,d,True,바른 어린이집,바른 어린이집
+train_5965.jpg,train/train_5965.jpg,다음 중 이미지에 보이는 책 제목이 아닌 것은 무엇인가요?,자바와 함께하는 자료구조의 이해,파이썬으로 배우는 머신러닝,데이터 통신과 네트워크,컴퓨터 구조,b,a,a,False,파이썬으로 배우는 머신러닝,자바와 함께하는 자료구조의 이해
+train_5975.jpg,train/train_5975.jpg,이 간판에 적힌 글씨는 무엇을 의미하나요?,중국 요리 전문점 이름,부동산 중개업소 이름,주차 대행 서비스 안내,피부치료 병원 이름,a,c,c,False,중국 요리 전문점 이름,주차 대행 서비스 안내
+train_6010.jpg,train/train_6010.jpg,이 건물에 입주해 있는 치과 이름은 무엇인가요?,신 승 세 무 회 계,용 인 대 유 도 관,유 디 치 과,NH 농 협 은 행,c,c,c,True,유 디 치 과,유 디 치 과
+train_6019.jpg,train/train_6019.jpg,이 사진에 보이는 글자의 내용은 무엇인가요?,서행 15km 이하,속도 10km 제한,최고 속도 10km,서행 10km 이하,d,d,d,True,서행 10km 이하,서행 10km 이하
+train_6035.jpg,train/train_6035.jpg,이 포스터에 적힌 밴드 이름은 무엇인가요?,MUSE,RADWIMPS,COLDPLAY,ONE OK ROCK,a,a,a,True,MUSE,MUSE
+train_6049.jpg,train/train_6049.jpg,이 간판에 적힌 가게 이름은 무엇인가요?,THE BUFFIT LABS,THE BUFFIT,THE BUFFIT LAB,THE BUFFET LAB,c,c,c,True,THE BUFFIT LAB,THE BUFFIT LAB
+train_6060.jpg,train/train_6060.jpg,이 간판에서 가장 크게 보이는 식당 이름은 무엇인가요?,가정식집밥,대선159,행복식당,신호식당,d,d,d,True,신호식당,신호식당
+train_6074.jpg,train/train_6074.jpg,이 역에서 화장실까지 거리는 얼마나 됩니까?,30m,10m,20m,50m,a,a,a,True,30m,30m
+train_6092.jpg,train/train_6092.jpg,이 건물의 이름은 무엇인가요?,성판악국립공원탐방안내소,한라산탐방안내센터,한라산국립공원성판악탐방안내소,성판악국립공원한라산안내소,c,c,c,True,한라산국립공원성판악탐방안내소,한라산국립공원성판악탐방안내소
+train_6097.jpg,train/train_6097.jpg,이 장소에 설치된 대피소 표지판에서 '대피소'를 영어로 무엇이라고 표시하고 있나요?,SAFE ZONE,SHELTER,EVACUATION AREA,EMERGENCY EXIT,b,b,b,True,SHELTER,SHELTER
+train_6112.jpg,train/train_6112.jpg,이 음료수 캔에 적힌 제품명은 무엇인가요?,HOT6 THE QUEEN ENERGY,HOT6 THE PRINCE ENERGY,HOT6 THE HERO ENERGY,HOT6 THE KING ENERGY,d,d,d,True,HOT6 THE KING ENERGY,HOT6 THE KING ENERGY
+train_6120.jpg,train/train_6120.jpg,이 표지판에 적힌 내용 중 올바른 것은 무엇인가요?,차량 진입 금지,보행 시 차량 주의,자동차 출입 금지,보행자 전용 도로,b,b,b,True,보행 시 차량 주의,보행 시 차량 주의
+train_6122.jpg,train/train_6122.jpg,다음 중 '통제구역' 표지판에 적힌 내용으로 맞는 것은 무엇인가요?,주의: 누구나 출입 가능,출입 허가자만 출입 가능,경고: 관계자외 출입금지,주차는 관계자만 가능,c,c,c,True,경고: 관계자외 출입금지,경고: 관계자외 출입금지
+train_6125.jpg,train/train_6125.jpg,8월 3일에 치르는 첫 시험은 무엇과 관련된 평가인가요?,오프라인 평가,AI 활용 평가,과목평가와 월말 평가,최종 프로젝트 평가,c,c,c,True,과목평가와 월말 평가,과목평가와 월말 평가
+train_6128.jpg,train/train_6128.jpg,이 카페에서 판매하는 음료 중에 '엄마는 훌륭하다!'라는 이름이 붙은 음료가 아닌 것은 무엇인가요?,아메리카노,흑당 밀크티,밀크티 블렌디드,수박 주스,d,d,d,True,수박 주스,수박 주스
+train_6131.jpg,train/train_6131.jpg,이 간판에서 홍보하는 과일은 무엇인가요?,복숭아,배,포도,사과,a,a,a,True,복숭아,복숭아
+train_6140.jpg,train/train_6140.jpg,인경 수선실에서 바지 허리 수선 가격은 얼마부터인가요?,"15,000원","8,000원","18,000원","5,000원",a,a,a,True,"15,000원","15,000원"
+train_6152.jpg,train/train_6152.jpg,이 필통에 적힌 문구들 중 올바른 것은 무엇인가요?,피할 수 없다면 놀아라,피할 수 없다면 슬퍼해라,피할 수 없다면 참아라,피할 수 없다면 즐겨라,d,d,d,True,피할 수 없다면 즐겨라,피할 수 없다면 즐겨라
+train_6159.jpg,train/train_6159.jpg,렛 풀 다운 운동 시 호흡 방법에 대한 설명으로 옳은 것은 무엇인가요?,"밀으로 당기면서 호흡을 내쉬고, 놓을 때 호흡을 들이마신다.",호흡은 신경쓰지 않아도 된다.,"놓을 때 호흡을 내쉬고, 밀 때 호흡을 들이마신다.",운동 내내 호흡을 참는다.,a,a,a,True,"밀으로 당기면서 호흡을 내쉬고, 놓을 때 호흡을 들이마신다.","밀으로 당기면서 호흡을 내쉬고, 놓을 때 호흡을 들이마신다."
+train_6167.jpg,train/train_6167.jpg,호텔 내 금연 구역에 대한 설명 중 옳은 것은 무엇인가요?,모든 객실과 모든 구역에서 흡연이 금지되어 있다.,흡연으로 인해 요금 청구가 절대 없다.,흡연 시 숙박비를 돌려준다.,흡연 시 현관 앞 흡연구역을 이용할 수 없다.,a,a,a,True,모든 객실과 모든 구역에서 흡연이 금지되어 있다.,모든 객실과 모든 구역에서 흡연이 금지되어 있다.
+train_6173.jpg,train/train_6173.jpg,이 건물에 입주해 있는 성형외과의 이름은 무엇인가요?,법무법인 새명,리앤웰성형외과,수안,이민 음치과,b,b,b,True,리앤웰성형외과,리앤웰성형외과
+train_6175.jpg,train/train_6175.jpg,이 사진 속 안내 표지판에 적힌 영어 단어는 무엇인가요?,EXIT,ENTRANCE,CAUTION,STATION,a,a,a,True,EXIT,EXIT
+train_6190.jpg,train/train_6190.jpg,이 건물 2층에 위치한 곳의 종류는 무엇인가요?,카페,술집,노래방,서점,b,b,b,True,술집,술집
+train_6204.jpg,train/train_6204.jpg,이 이미지에서 가장 큰 광고판에 그려진 사람의 모습과 함께 적혀 있는 브랜드 이름은 무엇인가요?,Glico,Asahi,ZETTERIA,CHi,a,a,a,True,Glico,Glico
+train_6211.jpg,train/train_6211.jpg,이 도로 표지판에 표시된 '청명로'는 어느 방향으로 가라는 표시인가요?,오른쪽,직진,왼쪽,뒤로,b,c,c,False,직진,왼쪽
+train_6214.jpg,train/train_6214.jpg,큰 현수막에 적힌 문구는 무엇인가요?,무재해가 어렵다,무재해가 쉽다,무재해가 행복이다,무재해가 불행이다,c,c,c,True,무재해가 행복이다,무재해가 행복이다
+train_6242.jpg,train/train_6242.jpg,N12 동아리관 1층에 있는 동아리가 아닌 것은 무엇인가요?,TENZ,A-SOUND,모헤,TEAM MIRACLE,c,c,c,True,모헤,모헤
+train_6249.jpg,train/train_6249.jpg,이 음식점에서 점심특선으로 제공하는 메뉴 중 하나는 무엇인가요?,불백 구이 덮밥,된장찌개,닭다리구이 덮밥,김치찌개,c,c,c,True,닭다리구이 덮밥,닭다리구이 덮밥
+train_6257.jpg,train/train_6257.jpg,이 타로 카드 중에서 'THE DEVIL' 카드의 배경색은 무엇인가요?,주황색,분홍색,노란색,파란색,c,c,c,True,노란색,노란색
+train_6269.jpg,train/train_6269.jpg,이 음식점 간판에 적힌 문구 중에서 무한리필이 가능한 것은 무엇인가요?,명품 생삼겹살,흑돼지 대패,쌈야채 무한리필,명품 한돈 대패,c,c,c,True,쌈야채 무한리필,쌈야채 무한리필
+train_6276.jpg,train/train_6276.jpg,이 제품의 이름은 무엇인가요?,하이드레이트 크레아틴 모노 저스트,모노 크레아틴 저스트 하이드레이트,크레아틴 모노 저스트 하이드레이트,저스트 크레아틴 모노 하이드레이트,d,d,d,True,저스트 크레아틴 모노 하이드레이트,저스트 크레아틴 모노 하이드레이트
+train_6287.jpg,train/train_6287.jpg,이미지에 나온 서비스가 주로 어떤 사람들을 위한 것인가요?,운동을 좋아하는 사람들,요리를 좋아하는 사람들,음악을 좋아하는 사람들,차를 좋아하는 사람들,d,d,d,True,차를 좋아하는 사람들,차를 좋아하는 사람들
+train_6299.jpg,train/train_6299.jpg,사진 속 '걸대 감자탕' 간판에 적힌 전화번호는 무엇인가요?,02-555-7600,02-555-7601,02-2052-4050,02-1577-8388,a,c,c,False,02-555-7600,02-2052-4050
+train_6305.jpg,train/train_6305.jpg,이 가방에 들어있는 과일 건조 제품의 종류는 무엇인가요?,건조 망고만,건조 바나나와 망고 믹스,건조 망고와 파인애플 믹스,건조 파인애플만,c,c,c,True,건조 망고와 파인애플 믹스,건조 망고와 파인애플 믹스
+train_6312.jpg,train/train_6312.jpg,9월 12일 금요일 메뉴 중 식권 금액은 얼마인가요?,"5,000원","8,000원","6,000원","7,000원",d,d,d,True,"7,000원","7,000원"
+train_6319.jpg,train/train_6319.jpg,사진 속 두 가게 중 '준차이' 가게는 어떤 종류의 음식점을 의미하나요?,중식당,일식당,양식당,한식당,a,a,a,True,중식당,중식당
+train_6338.jpg,train/train_6338.jpg,이 간판에 적힌 문구 중 영어로 옳게 적힌 것은 무엇인가요?,Do you likes cheese cake?,Do you liking cheese cake?,Do you like cheese cake?,Do you liked cheese cake?,c,c,c,True,Do you like cheese cake?,Do you like cheese cake?
+train_6377.jpg,train/train_6377.jpg,메뉴판에 따르면 '된장짜글이밥'의 가격은 얼마인가요?,"7,000원","10,000원","6,000원","4,000원",c,c,c,True,"6,000원","6,000원"
+train_6388.jpg,train/train_6388.jpg,이 사진에 보이는 두 상점의 이름은 무엇인가요?,"커피 오아시스, GS25","커피 오아시스, CU","스타벅스, CU","투썸플레이스, GS25",a,a,a,True,"커피 오아시스, GS25","커피 오아시스, GS25"
+train_6397.jpg,train/train_6397.jpg,이 케이크에 붙어 있는 상호명은 무엇인가요?,CHEFCHO,DOW'S,2020,PORT,a,a,a,True,CHEFCHO,CHEFCHO
+train_6405.jpg,train/train_6405.jpg,사진 속 가게 '빈소 나주곰탕 5번'에서 제공하는 음식은 무엇인가요?,김밥,떡볶이,비빔밥,곰탕,d,d,d,True,곰탕,곰탕
+train_6415.jpg,train/train_6415.jpg,사진에 보이는 '만석군'은 어떤 종류의 음식점인가요?,양식당,한식부페,일식집,중식당,b,b,b,True,한식부페,한식부페
+train_6421.jpg,train/train_6421.jpg,이 사진에 보이는 안내판에 적힌 문구는 무엇인가요?,진입금지,서행,주차금지,출차주의,d,d,d,True,출차주의,출차주의
+train_6428.jpg,train/train_6428.jpg,이 간판에 적힌 장소는 무엇인가요?,커피 전문점,수제 버거 전문점,영화관 입구,연인 노래 연습장,d,d,d,True,연인 노래 연습장,연인 노래 연습장
+train_6433.jpg,train/train_6433.jpg,사진 속 안내판에 따르면 '파미에스트레이'는 어느 지하철 호선을 의미하나요?,1호선,2호선,5호선,3·7·9호선,d,d,d,True,3·7·9호선,3·7·9호선
+train_6436.jpg,train/train_6436.jpg,세탁기용량 20kg 기준으로 표준코스의 세탁 요금은 얼마인가요?,"6,000","6,500","7,000","5,500",a,a,a,True,"6,000","6,000"
+train_6448.jpg,train/train_6448.jpg,이 건물의 간판에 적힌 'NH농협' 곡약지점이 위치한 곳의 이름은 무엇인가요?,서울중앙농협 곡약지점,안양원예농협 곡약지점,대구농협 곡약지점,부산원예농협 곡약지점,b,b,b,True,안양원예농협 곡약지점,안양원예농협 곡약지점
+train_6453.jpg,train/train_6453.jpg,위 이미지에서 '건강하고 맛있게 보관이 가능한' 용기의 재질은 무엇인가요?,종이,금속,플라스틱,유리,d,d,d,True,유리,유리
+train_6470.jpg,train/train_6470.jpg,이 사진에 보이는 한의원의 전화번호는 무엇인가요?,475-1075,476-1075,472-2870,472-1075,a,a,a,True,475-1075,475-1075
+train_6480.jpg,train/train_6480.jpg,스티커에 적힌 문구는 무엇인가요?,조심하세요! 개가 있어요.,여기서 사진 촬영 금지입니다.,손 소독제를 꼭 사용하세요.,앗 들켰다! 다른 로라도 찾아봐!,d,d,d,True,앗 들켰다! 다른 로라도 찾아봐!,앗 들켰다! 다른 로라도 찾아봐!
+train_6504.jpg,train/train_6504.jpg,이 야구 경기에서 한국과 대결하는 상대 국가의 국기는 무엇인가요?,일본,미국,중국,호주,d,d,d,True,호주,호주
+train_6508.jpg,train/train_6508.jpg,이 간판에 적힌 상호명은 무엇인가요?,Santorini,Athens,Mykonos,Rhodes,a,a,a,True,Santorini,Santorini
+train_6517.jpg,train/train_6517.jpg,사진 속 노란색 현수막에 적힌 문구 중 맞는 것은 무엇인가요?,기다려주는 깜빡이 켜는 배려운전 양보운전,깜빡이 켜는 배려운전 기다려주는 양보운전,양보운전 깜빡이 켜는 배려운전 기다려주는,배려운전 기다려주는 양보운전 깜빡이 켜는,b,b,b,True,깜빡이 켜는 배려운전 기다려주는 양보운전,깜빡이 켜는 배려운전 기다려주는 양보운전
+train_6525.jpg,train/train_6525.jpg,이 약국 간판에 적힌 전화번호는 무엇인가요?,752-1316,2522-0000,1568-0000,100-2000,a,a,a,True,752-1316,752-1316
+train_6529.jpg,train/train_6529.jpg,이 이미지에서 트램에 적힌 글귀 중 맞는 것은 무엇인가요?,THE LARGEST AND BROADEST,THE NEWEST AND FASTEST,THE OLDEST AND SHORTEST,THE SMALLEST AND NARROWEST,a,a,a,True,THE LARGEST AND BROADEST,THE LARGEST AND BROADEST
+train_6538.jpg,train/train_6538.jpg,이 메시지 보드에서 2025년 11월 14일부터 16일까지 개최되는 행사의 이름은 무엇인가요?,MUSIC FIESTA 2025,LIVE CONCERT 2025,WONDERLIVE 2025,K-POP FESTIVAL 2025,c,c,c,True,WONDERLIVE 2025,WONDERLIVE 2025
+train_6543.jpg,train/train_6543.jpg,오른쪽 상자에 적힌 판매 가격은 얼마인가요?,55000,10000,30000,12000,a,a,a,True,55000,55000
+train_6548.jpg,train/train_6548.jpg,이 술병 라벨에 적힌 브랜드 이름은 무엇인가요?,CHIVAS REGAL,KAVALAN,JINRO,JACK DANIEL'S,b,b,b,True,KAVALAN,KAVALAN
+train_6559.jpg,train/train_6559.jpg,이 가게의 간판에 적힌 상호명은 무엇인가요?,행복사진관,청년사진관,모던사진관,초원사진관,d,d,d,True,초원사진관,초원사진관
+train_6561.jpg,train/train_6561.jpg,야구 경기장 스코어보드에 나온 선수 박준순의 타율은 얼마인가요?,0.310,0.286,0.313,0.299,b,c,c,False,0.286,0.313
+train_6567.jpg,train/train_6567.jpg,이 부동산 중개소 간판에 적힌 전화번호는 무엇인가요?,T.555-6789,T.123-4567,T.789-0123,T.476-0044,d,d,d,True,T.476-0044,T.476-0044
+train_6573.jpg,train/train_6573.jpg,이 가게의 상호명은 무엇인가요?,원적외선 직화 돼지양념구이,문도서점,새경매 부동산,진주 쌀밥,a,a,a,True,원적외선 직화 돼지양념구이,원적외선 직화 돼지양념구이
+train_6577.jpg,train/train_6577.jpg,이 사진에 보이는 건물의 이름은 무엇인가요?,GREEN TEA HOUSE,OSULLOC TEA MUSEUM,OSULLOC COFFEE SHOP,JEJU TEA MUSEUM,b,b,b,True,OSULLOC TEA MUSEUM,OSULLOC TEA MUSEUM
+train_6600.jpg,train/train_6600.jpg,이 건물에 적힌 회사 이름은 무엇인가요?,삼성전자 Samsung Electronics,현대자동차 Hyundai Motor,LG화학 LG Chem,쎄트렉아이 SATREC INITIATIVE,d,d,d,True,쎄트렉아이 SATREC INITIATIVE,쎄트렉아이 SATREC INITIATIVE
+train_6602.jpg,train/train_6602.jpg,이미지에 보이는 간판 중에서 '봉구스밥버거' 옆에 적힌 영어 문구는 무엇인가요?,Fresh and Tasty,Go Together!,Best Burger,Welcome!,b,b,b,True,Go Together!,Go Together!
+train_6611.jpg,train/train_6611.jpg,컨테이너에 적힌 경고 문구는 무엇인가요?,"TARE 4,570 KG","MAX. GR. 25,000 KG","PAYLOAD 20,430 KG","CAUTION 9'6"""" HIGH",d,d,d,True,"CAUTION 9'6"""" HIGH","CAUTION 9'6"""" HIGH"
+train_6614.jpg,train/train_6614.jpg,이 이미지에 적힌 글자는 무엇인가요?,LA SEINE,LE SEIN,LE SEINE,LA SEIN,a,a,a,True,LA SEINE,LA SEINE
+train_6617.jpg,train/train_6617.jpg,다음 중 'UNKNOWN' 칵테일에 포함된 재료가 아닌 것은 무엇인가요?,레몬,스피릿,드라이 바닐라,피트위스키 베이스,a,a,a,True,레몬,레몬
+train_6628.jpg,train/train_6628.jpg,계단에 붙어 있는 안내문에는 무엇이라고 적혀 있나요?,계단 주의,좌측 보행,우측 보행,중앙 보행,c,c,c,True,우측 보행,우측 보행
+train_6629.jpg,train/train_6629.jpg,이 간판에 적힌 병원 이름은 무엇인가요?,맑음 피부과,맑음 치과,맑음 정신건강의학과,맑음 내과,c,c,c,True,맑음 정신건강의학과,맑음 정신건강의학과
+train_6643.jpg,train/train_6643.jpg,이 스티커 판매대에 적힌 영어 문구는 무엇인가요?,B-SIDE LABEL Pok?mon BOOKS,B-SIDE LABEL Pok?mon TOYS,B-SIDE LABEL Pok?mon STICKER,B-SIDE LABEL Pok?mon CARDS,c,c,c,True,B-SIDE LABEL Pok?mon STICKER,B-SIDE LABEL Pok?mon STICKER
+train_6653.jpg,train/train_6653.jpg,이 장소에서 개최되는 행사는 무엇인가요?,마로니에 어린이공원 개장식,도서관 개관식,한강 마라톤 대회,서울시청 축제,a,a,a,True,마로니에 어린이공원 개장식,마로니에 어린이공원 개장식
+train_6657.jpg,train/train_6657.jpg,셀독24 스터디카페 창동점의 무인 시스템 운영 시간은 어떻게 되나요?,평일 오전 7시부터 오후 10시까지,주말만 운영,주중 9시부터 18시까지,"24시간, 365일",d,d,d,True,"24시간, 365일","24시간, 365일"
+train_6660.jpg,train/train_6660.jpg,포켓몬 초코롤 과자에 적힌 유통기한은 언제인가요?,2025.12.31까지,2027.01.01까지,2024.06.30까지,2026.08.17까지,d,d,d,True,2026.08.17까지,2026.08.17까지
+train_6680.jpg,train/train_6680.jpg,사진 속 '족발의 효능' 중 3번째로 적힌 내용은 무엇인가요?,콜레스테롤 축적을 막아줘요.,숙취를 제거해줘요.,피부미용과 노화방지에 효과 있어요.,산모의 모유분비를 촉진해요.,a,a,a,True,콜레스테롤 축적을 막아줘요.,콜레스테롤 축적을 막아줘요.
+train_6684.jpg,train/train_6684.jpg,이 간판에 따르면 'Joe's Pizza'가 뉴욕에서 어떤 평가를 받고 있나요?,뉴욕에서 가장 작은 피자 가게,뉴욕에서 가장 비싼 피자,뉴욕 최고의 피자,뉴욕에서 가장 오래된 피자,c,c,c,True,뉴욕 최고의 피자,뉴욕 최고의 피자
+train_6713.jpg,train/train_6713.jpg,이 영수증에서 계산된 총 금액은 얼마인가요?,"10,000원","15,000원","13,000원","12,000원",b,d,d,False,"15,000원","12,000원"
+train_6714.jpg,train/train_6714.jpg,이 거리에서 눈에 띄는 큰 간판에 그려진 동물은 무엇인가요?,게,새우,문어,오징어,a,a,a,True,게,게

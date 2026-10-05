@@ -1,0 +1,9 @@
+{
+  "run_dir": "C:\\work\\ai_cha\\output\\version3\\20260921_114740_e9b12c2f",
+  "model_dir": "C:\\work\\ai_cha\\downloads\\models\\Qwen3-VL-4B-Instruct",
+  "adapter_dir": "C:\\work\\ai_cha\\output\\version3\\20260921_114740_e9b12c2f\\qwen3_vl_4b_lora",
+  "validation_rows": 671,
+  "wrong_count": 54,
+  "accuracy": 0.9195230998509687,
+  "previous_accuracy": 0.9225037257824144
+}

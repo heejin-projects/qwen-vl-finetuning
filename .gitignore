@@ -1,0 +1,17 @@
+# 루트의 데이터 폴더 제외
+data
+
+# 모든 경로의 모델 폴더 제외
+qwen3_vl_4b_lora
+
+# 자동 생성 캐시 제외
+__pycache__
+.pyc
+.ipynb_checkpoints
+
+# 가상환경 및 개인 환경 설정 제외
+.venv
+venv
+.env
+.env.
+!.env.example
